@@ -1,0 +1,53 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Automated scans find only part of accessibility issues and do not replace manual testing. There is also a CLI (`npm run scan`) for the same engine.",
+  "contact": "hello@twendale.com",
+  "features": "Free online WCAG 2.2 AA scanner. Opens a public page in real Chrome, runs axe-core, maps every finding to its success criterion and impact, and gives before/after code fixes. Paid plans re-scan weekly and email when new issues appear. Automated checks find only part of the issues and do not replace manual testing.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Sarah Abdullah",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-28",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-11-28T18:29:30.799Z",
+  "submission_ref": "a6c8cbf0-eb59-11f1-ab7b-13ca35a77499",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Twendale",
+  "type": [
+    "Online tool",
+    "Command-line / CI"
+  ],
+  "website": "https://twendale.com"
+}
