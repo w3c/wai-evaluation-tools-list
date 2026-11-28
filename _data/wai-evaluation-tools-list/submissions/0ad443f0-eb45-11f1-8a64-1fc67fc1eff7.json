@@ -1,0 +1,64 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "kontakt@clarbee.com",
+  "features": "Free online website scanner that checks a web page, and where possible up to 9 more pages of the same site, for common accessibility issues and explains them in plain language, with pointers to the European Accessibility Act. It also covers cookies, seller details and AI transparency. Available in 24 EU languages.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "bg",
+    "hr",
+    "cs",
+    "da",
+    "nl",
+    "en",
+    "et",
+    "fi",
+    "fr",
+    "de",
+    "el",
+    "hu",
+    "ga",
+    "it",
+    "lv",
+    "lt",
+    "mt",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "sl",
+    "es",
+    "sv"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Clarbee",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-11-28T16:01:59.216Z",
+  "submission_ref": "0ad443f0-eb45-11f1-8a64-1fc67fc1eff7",
+  "title": "Clarbee EAA accessibility test",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://clarbee.com/en/eaa-test/"
+}
