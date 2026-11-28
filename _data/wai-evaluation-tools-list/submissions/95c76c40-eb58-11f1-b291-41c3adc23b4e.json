@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "help@vibe-fixer.com",
+  "features": "Free online check of a Shopify store's public homepage. It loads the page like a visitor in a desktop-sized browser window and runs automated, read-only checks for WCAG 2.0 and 2.1 Levels A and AA with axe-core 4.14.0 (no WCAG 2.2 checks). The report usually appears on the page in about a minute",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "VibeFix (vibe-fixer.com)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-11",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-11-28T18:21:52.772Z",
+  "submission_ref": "95c76c40-eb58-11f1-b291-41c3adc23b4e",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "VibeFix Shopify Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://vibe-fixer.com/tools/shopify-accessibility-checker"
+}
