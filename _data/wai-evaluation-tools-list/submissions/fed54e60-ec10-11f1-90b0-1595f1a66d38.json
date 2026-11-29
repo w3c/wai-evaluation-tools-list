@@ -1,0 +1,51 @@
+{
+  "a11yloc": "https://aiwebpageseo.com/accessibility-statement.html",
+  "actrules": "https://aiwebpageseo.com/aiwebpageseo-act-earl.json",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "advice@aiwebpageseo.com",
+  "features": "Crawls a website, groups pages by template and runs the full rendered accessibility audit on each template against WCAG 2.2 Level A and AA. Reports all 55 criteria per template with issues ranked by how many pages they affect. Uses the same W3C ACT verified engine as the single-page audit.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en",
+    ""
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "AI Web Page SEO",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-11-29T16:21:56.422Z",
+  "submission_ref": "fed54e60-ec10-11f1-90b0-1595f1a66d38",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "AI Web Page SEO Site-Wide Accessibility Audit",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://aiwebpageseo.com/site-wide-audit.html"
+}
