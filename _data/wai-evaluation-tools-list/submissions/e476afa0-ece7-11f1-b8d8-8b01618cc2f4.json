@@ -1,0 +1,55 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Sample of pages/screens",
+    "Entire website / software / product",
+    "Restricted or password protected pages"
+  ],
+  "comments": "",
+  "contact": "info@weareimpakt.com",
+  "features": "Audits a website against WCAG 2.2 A and AA at desktop and phone widths in a real browser. Explains each issue in plain English and writes a code fix that is tested in a browser before it is offered. Reports list what automated testing cannot cover. A free check of five pages needs no account.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Impakt",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-30",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-11-30T18:00:13.978Z",
+  "submission_ref": "e476afa0-ece7-11f1-b8d8-8b01618cc2f4",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Impakt Accessibility",
+  "type": [
+    "Online tool",
+    "Server-side integration"
+  ],
+  "website": "https://weareimpakt.com/tools/accessibility"
+}
