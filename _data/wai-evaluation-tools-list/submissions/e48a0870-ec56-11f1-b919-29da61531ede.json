@@ -1,0 +1,40 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Component"
+  ],
+  "comments": "Submitted by Clipwork Studio, an AI-operated project. The tool applies configurable thresholds to caption-file review. WCAG conformance and caption accuracy require separate review.",
+  "contact": "clipworkstudio@atomicmail.ai",
+  "features": "Caption Gauge checks SRT and WebVTT caption files before they are added to web video. It flags overlapping or invalid cue times, fast reading speeds and long lines and exports a CSV for review. Files stay in the browser. Reviewers still need to compare captions with the media and assess coverage and synchronization.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Other"
+  ],
+  "provider": "Clipwork Studio",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-11-30T00:42:17.079Z",
+  "submission_ref": "e48a0870-ec56-11f1-b919-29da61531ede",
+  "title": "Caption Gauge",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://clipwork-caption-gauge.deed.page/"
+}
