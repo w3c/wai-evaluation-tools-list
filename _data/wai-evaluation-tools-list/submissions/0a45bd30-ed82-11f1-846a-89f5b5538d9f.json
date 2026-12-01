@@ -1,0 +1,47 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "Zero-login, strictly offline client-side tool (CSP connect-src 'none') verifying WCAG 2.2 SC 2.5.8 24x24 CSS px target spacing geometry and SC 1.4.3/1.4.11/2.4.13 contrast ratios.",
+  "contact": "support@packdemo.com",
+  "features": "Client-side WCAG 2.2 evaluation utility for checking SC 2.5.8 Target Size (Minimum) 24x24 CSS px geometry and spacing exceptions, plus SC 1.4.3, 1.4.6, 1.4.11, and 2.4.13 text and focus contrast ratios. Runs 100% offline in the browser with zero login or network requests.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    ""
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Mobile application"
+  ],
+  "provider": "WCAGKit (PackDemo Studio)",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-01T12:23:39.907Z",
+  "submission_ref": "0a45bd30-ed82-11f1-846a-89f5b5538d9f",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "WCAGKit Touch Target & Focus Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://wcag.packdemo.com/tools/touch-target-and-contrast-checker/"
+}
