@@ -1,0 +1,38 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "seotraffic@converge.ai",
+  "features": "Covey by Converge AI is your team’s AI business partner. Bring people, AI agents, and business knowledge into one shared workspace. Work together from the first question to the finished result, without having to explain the business again each time someone new joins the work.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Subscription",
+    "on",
+    "freemium"
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Converge AI",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-03",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-01T02:09:07.766Z",
+  "submission_ref": "30c38560-ed2c-11f1-9c06-3764214da951",
+  "title": "Covey AI: Research, Write, and Build Presentations with Your Team",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://covey.converge.ai/"
+}
