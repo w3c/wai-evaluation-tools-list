@@ -1,0 +1,56 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Supports PDF/UA (ISO 14289-1), WCAG 2.1 AA, ADA Title II, and EU EAA compliance checking in bulk (10 to 500+ PDFs at once) 100% client-side in the browser with zero file uploads. Works on Windows, macOS, Linux, and Chromebook.",
+  "contact": "marginalia.clips@proton.me",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux",
+    "Other"
+  ],
+  "features": "BatchUA audits 10 to 500+ PDFs at once directly in your browser with zero file uploads. It checks PDF/UA structure tags, document language, title, bookmarks, alt text, and digital signature protection, generating instant compliance scores, remediation roadmaps, CSV/HTML reports, and 1-click metadata Quick-Fix. Works on Mac, Windows, and Chromebook.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "ShowMeSheets",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-25",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-01T14:27:30.826Z",
+  "submission_ref": "5771fea0-ed93-11f1-8449-e511a931ceef",
+  "technology": [
+    "PDF"
+  ],
+  "title": "BatchUA",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://batchua.pages.dev/"
+}
