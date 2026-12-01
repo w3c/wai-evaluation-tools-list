@@ -1,0 +1,56 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Restricted or password protected pages"
+  ],
+  "browsers": [
+    "Chrome",
+    "Edge",
+    "Firefox",
+    "Opera"
+  ],
+  "comments": "",
+  "contact": "hllrswt@gmail.com",
+  "features": "Checks one public page in a real browser against WCAG 2.2 A and AA rules (axe-core) plus keyboard, contrast-on-images and 320px layout checks. Shows a score, issues grouped by who they affect and code examples for fixes. No sign-up. A free browser extension runs the same check on pages behind a login.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Pulxon (Voxgard Inc.)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-11",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-01T23:22:36.637Z",
+  "submission_ref": "17fff8d0-edde-11f1-a1f1-29d8a23a6cb2",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Pulxon Accessibility Checker",
+  "type": [
+    "Browser plugin",
+    "Online tool"
+  ],
+  "website": "https://pulxon.com/checker"
+}
