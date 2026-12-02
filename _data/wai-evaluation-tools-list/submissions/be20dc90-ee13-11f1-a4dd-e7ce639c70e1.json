@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "",
+  "contact": "contact@viewoo.co",
+  "features": "Viewoo is a free TikTok viewer that runs in your browser. Paste a username or any TikTok link to open public stories, profiles, videos and comments — no account, no app, nothing to install. ",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Viewoo",
+  "publish-permission": "on",
+  "purpose": [
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-10-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-02T05:46:38.681Z",
+  "submission_ref": "be20dc90-ee13-11f1-a4dd-e7ce639c70e1",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Viewoo",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://viewoo.co"
+}
