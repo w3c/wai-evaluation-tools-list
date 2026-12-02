@@ -1,0 +1,57 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "",
+  "contact": "emberjoffroy@gmail.com",
+  "desktop": [
+    "Android",
+    "Windows"
+  ],
+  "features": "Ember is an AI team designed for entrepreneurs and founders. It helps you think, decide and execute across strategy, fundraising, sales, content creation and business operations. With Ember, you describe your project and the platform uses multiple AI models, your company context and end-to-end workflows to move your business forward. Its modules in",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en",
+    ""
+  ],
+  "license": [
+    "Limited free functionality",
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": " EMBER Origin SAS",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2025-02-09",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-02T19:54:55.797Z",
+  "submission_ref": "3f2c6e50-ee8a-11f1-b323-55cc4bd08cdf",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Ember",
+  "type": [
+    "Browser plugin",
+    "Online tool"
+  ],
+  "website": "https://ember.do/en"
+}
