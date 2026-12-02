@@ -1,0 +1,48 @@
+{
+  "a11yloc": "https://clearlayeraccess.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "The checker runs fully in the browser (pdf.js), so files are never uploaded. A bulk version for up to 1,000 PDFs is at https://clearlayeraccess.com/bulk-pdf-checker. The result shows a risk indicator, not a conformance score.",
+  "contact": "info@clearlayeraccess.com",
+  "features": "Free in-browser PDF checker. Runs about 20 automated checks (tags, untagged content, alt text, headings, lists, table headers, form fields, tab order, links, language, title, PDF/UA identifier, sampled contrast, scanned pages) with a tag-tree and reading-order preview. The file never leaves your device. Automated checks cover only part of WCAG.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "ClearLayer Access (Dominion Technologies, LLC)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-06",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-02T21:24:35.235Z",
+  "submission_ref": "c5918730-ee96-11f1-b15b-f3071981c651",
+  "technology": [
+    "PDF"
+  ],
+  "title": "ClearLayer Free PDF Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://clearlayeraccess.com/pdf-accessibility-checker"
+}
