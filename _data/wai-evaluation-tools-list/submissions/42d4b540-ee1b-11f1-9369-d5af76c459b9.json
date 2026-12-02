@@ -1,0 +1,55 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product"
+  ],
+  "comments": "Contact: ValidPDFUA Support. Standards supported also include PDF/UA-1 (ISO 14289-1) and Matterhorn Protocol 1.1 via veraPDF 1.30.4.",
+  "contact": "support@validpdfua.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Online PDF/UA-1 validator (free full-document veraPDF 1.30.4 diagnostics + 2-page preview) and automated remediation tool for ADA Title II compliance. Validates structure trees (/StructTreeRoot, /MarkInfo) using veraPDF 1.30.4 and fixes untagged PDFs with OCR and font subset embedding.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    "on",
+    "Free tier includes full-document veraPDF 1.30.4 diagnostics & 2-page deterministic preview"
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "ValidPDFUA Team",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-02T06:40:27.796Z",
+  "submission_ref": "42d4b540-ee1b-11f1-9369-d5af76c459b9",
+  "technology": [
+    "PDF"
+  ],
+  "title": "ValidPDFUA",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://validpdfua.com"
+}
