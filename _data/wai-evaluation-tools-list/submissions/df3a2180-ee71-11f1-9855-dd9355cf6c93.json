@@ -1,0 +1,58 @@
+{
+  "a11yloc": "https://whatcoloristhis.com/accessibility/",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Creating an accessibility score",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Component"
+  ],
+  "browsers": [
+    "Chrome",
+    "Safari",
+    "Edge",
+    "Firefox",
+    "Opera",
+    "Other"
+  ],
+  "comments": "",
+  "contact": "mike@whatcoloristhis.com",
+  "features": "Free browser-based color accessibility tools. The contrast checker measures WCAG 2.x ratios, shows APCA alongside, and suggests the nearest passing color that keeps the hue. The color blindness simulator shows any image through each common type of color vision deficiency, side by side. Nothing is uploaded, and there is no sign-up.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Other"
+  ],
+  "provider": "whatcoloristhis.com",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-07-06",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-02T17:00:26.904Z",
+  "submission_ref": "df3a2180-ee71-11f1-9855-dd9355cf6c93",
+  "title": "What Color Is This: Contrast Checker and Color Blindness Simulator",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://whatcoloristhis.com/tools/contrast-checker/"
+}
