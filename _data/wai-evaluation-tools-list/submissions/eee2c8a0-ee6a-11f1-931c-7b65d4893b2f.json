@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "contact@consentlab.eu",
+  "features": "Free online checker that tests one web page against WCAG 2.2 AA and RGAA 4 and returns a score out of 100 with the first issues found, in English or French. No account or email needed. An optional paid audit (49 EUR) checks up to 100 pages in a real browser with axe-core, with fix guidance for each issue.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en",
+    "fr"
+  ],
+  "license": [
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "ConsentLab",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-07-03",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-02T16:10:46.698Z",
+  "submission_ref": "eee2c8a0-ee6a-11f1-931c-7b65d4893b2f",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "ConsentLab Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://consentlab.eu/en/accessibility-checker"
+}
