@@ -1,0 +1,40 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "shane@panacalc.com",
+  "features": "Calculates the WCAG contrast ratio for two already-linearized relative luminance values from 0 to 1. Shows the equation and worked examples for manual checks of a text and background color pair. It does not accept RGB or hex values, scan pages, or determine full WCAG conformance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "PanaCalc",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-08",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-03T05:31:32.985Z",
+  "submission_ref": "ccb45e90-eeda-11f1-8ff6-d39d7a236a9c",
+  "title": "WCAG Luminance Contrast Calculator",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://panacalc.com/wcag-luminance-contrast-calculator/"
+}
