@@ -1,0 +1,64 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Component",
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product",
+    "Restricted or password protected pages"
+  ],
+  "comments": "",
+  "contact": "thatguy@markwyner.com",
+  "desktop": [
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Ratio is designed to do one thing well: use WCAG algorithms to validate color contrast for accessibility. Specifically for SC 1.4.3, SC 1.4.11, and SC 2.4.13. It’s a native app, available for macOS and Linux.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Mobile application",
+    "Document",
+    "Other"
+  ],
+  "provider": "Mark Wyner",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2025-10-11",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-03T21:28:36.468Z",
+  "submission_ref": "7fc48340-ef60-11f1-a7d2-9fc2dc3b5d19",
+  "technology": [
+    "HTML / XHTML",
+    "CSS",
+    "EPUB",
+    "PDF",
+    "Microsoft Office documents",
+    "Markdown",
+    "Open Document Format (ODF)"
+  ],
+  "title": "Ratio",
+  "type": [
+    "Desktop application"
+  ],
+  "website": "https://ratioapp.markwyner.com"
+}
