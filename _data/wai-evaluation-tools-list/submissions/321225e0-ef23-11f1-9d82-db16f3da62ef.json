@@ -1,0 +1,39 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "prantorighttrackit@gmail.com",
+  "features": "We make it ofr WakeUp is the mission alarm clock for heavy sleepers who can’t stop snoozing. When your alarm rings, you must complete a mission before it turns off. No snooze button. No easy dismiss. No more oversleeping.\r\n",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en",
+    ""
+  ],
+  "license": [
+    "Free",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Mobile application"
+  ],
+  "provider": "Right Tracks IT",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-04",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-03T14:09:46.814Z",
+  "submission_ref": "321225e0-ef23-11f1-9d82-db16f3da62ef",
+  "title": "WakeUp: Alam Clock to Wake Up",
+  "type": [
+    "Mobile application"
+  ],
+  "website": "https://play.google.com/store/apps/details?id=com.righttracks.wakeup&hl=en"
+}
