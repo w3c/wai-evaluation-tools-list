@@ -1,0 +1,37 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "alfredo@missionhires.com",
+  "features": "MissionHires sources, engages, evaluates, and submits candidates 10× faster, so staffing and recruiting agencies can focus on what matters, placing the best candidate we get them.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Other"
+  ],
+  "provider": "MissionHires",
+  "publish-permission": "on",
+  "purpose": [
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-12-03",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-03T10:47:29.089Z",
+  "submission_ref": "ef6c4b10-ef06-11f1-bc4e-930b07632f0b",
+  "title": "MissionHires",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://missionhires.com/"
+}
