@@ -1,0 +1,63 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product",
+    "Restricted or password protected pages"
+  ],
+  "comments": "Free for scans of up to 3 pages with every check, with Pro and Agency plans for larger sites. A 10-page sample scan runs on elevenpoint.app without a download.",
+  "contact": "hi@elevenpoint.app",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Desktop app that crawls a whole website and runs axe-core on every page for WCAG 2.2, then tests what the markup alone can't show: a keyboard walk, 400% zoom, text spacing, content on hover and form errors. Findings are grouped by the template behind them, compared across scans and exported as reports, including a VPAT ACR and a WCAG-EM report.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Portseif LLC",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-10-30",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-04T09:35:11.709Z",
+  "submission_ref": "008e60d0-efc6-11f1-b401-db5f38e58e72",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Elevenpoint",
+  "type": [
+    "Desktop application",
+    "Online tool"
+  ],
+  "website": "https://elevenpoint.app"
+}
