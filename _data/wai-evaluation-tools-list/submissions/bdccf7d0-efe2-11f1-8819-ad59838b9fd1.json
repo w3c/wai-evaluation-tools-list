@@ -1,0 +1,60 @@
+{
+  "a11yloc": "https://polypane.app/accessibility-statement/",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages"
+  ],
+  "automated": [
+    "Component",
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product",
+    "Restricted or password protected pages"
+  ],
+  "comments": "Polypane was listed on the old tool, and used by many accessibility practisioners. ",
+  "contact": "support@polypane.app",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Polypane is a browser with accessibility testing features integrated in the core experience. Inspect the accessibility tree, validate various document outlines (headings, landmarks, forms etc),  checking contrast, focus order validation, simulation of different impairments (permanent, temporary and situational), target size testing and much more.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Polypane BV",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2019-12-05",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-04T13:00:55.117Z",
+  "submission_ref": "bdccf7d0-efe2-11f1-8819-ad59838b9fd1",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Polypane",
+  "type": [
+    "Desktop application",
+    "Command-line / CI"
+  ],
+  "website": "https://polypane.app"
+}
