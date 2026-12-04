@@ -1,0 +1,65 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "browsers": [
+    "Chrome",
+    "Safari",
+    "Edge",
+    "Firefox",
+    "Opera"
+  ],
+  "comments": "Submitted by: Klar - IT Solutions. Supports ISO 14289-1 (PDF/UA-1), ISO 14289-2 (PDF/UA-2), and WCAG 2.2 AA. Open-source CI/CD CLI repository: https://github.com/KlarPDF/klarpdf-cli",
+  "contact": "support@klarpdf.com",
+  "desktop": [
+    "Android",
+    "iOS",
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Browser-based PDF/UA-1 (ISO 14289-1) & PDF/UA-2 accessibility validator and remediation platform powered by the KlarPDF ISO 14289-1 Engine. Unlimited free cloud checks, printable ISO 14289-1 reports, auto-tagging, WCAG 2.2 AA HTML5 export, open-source CI/CD CLI (klarpdf-cli), macOS/Linux/Windows, 15-min zero-retention.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en",
+    "de"
+  ],
+  "license": [
+    "Free",
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Klar - IT Solutions",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-04T16:27:25.716Z",
+  "submission_ref": "972c5540-efff-11f1-9ee3-f9299aa9391e",
+  "technology": [
+    "PDF"
+  ],
+  "title": "KlarPDF",
+  "type": [
+    "Online tool",
+    "Server-side integration",
+    "Command-line / CI"
+  ],
+  "website": "https://klarpdf.com/"
+}
