@@ -1,0 +1,47 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "info@testsynclab.com",
+  "features": "Free online checker that tests a web page for common WCAG 2.2 AA failures: page language and title, blocked zoom, images without alt text, links and buttons without accessible names, unlabeled form fields, autocomplete, headings, skip link, landmarks, iframe titles, tabindex and link text. Gives a score and a suggested fix for each issue.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "TestSync Lab",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-05",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-05T19:10:17.372Z",
+  "submission_ref": "81f275c0-f0df-11f1-913d-d5fdfb0d765e",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "TestSync Lab Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.testsynclab.com/tools/accessibility-checker"
+}
