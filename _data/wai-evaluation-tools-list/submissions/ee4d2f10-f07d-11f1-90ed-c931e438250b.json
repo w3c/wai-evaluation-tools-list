@@ -1,0 +1,48 @@
+{
+  "a11yloc": "https://docremediator.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "This listing is for the check-only page, which tests a PDF without changing it. The same site separately offers automated repair as an option after checking.",
+  "contact": "awdewm4565@gmail.com",
+  "features": "Free online PDF checker. Tests a PDF against PDF/UA-1 (veraPDF) and a WCAG 2.2 checklist without changing it, lists each failing check with its page, shows a screen reader preview of the tagged reading order, and makes an accessible report PDF. No account needed; files are deleted after one day.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Doc Remediator",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-04",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-05T07:31:48.482Z",
+  "submission_ref": "ee4d2f10-f07d-11f1-90ed-c931e438250b",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Doc Remediator: Check a PDF",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://docremediator.com/check"
+}
