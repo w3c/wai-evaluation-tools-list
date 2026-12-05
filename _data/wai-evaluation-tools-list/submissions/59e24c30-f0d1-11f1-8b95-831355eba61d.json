@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "AccessiWise provides a free online tool to help website owners identify potential digital accessibility issues through automated WCAG 2.2 testing. The scanner provides an accessibility score, categorizes potential findings by severity, and offers recommendations to help users understand and address identified issues.\r\n\r\nWe recognize that automated testing cannot identify every accessibility barrier. A comprehensive accessibility evaluation should also include manual testing, including keyboard navigation and assistive technology testing. AccessiWise offers additional professional accessibility evaluation services to help validate automated findings and identify issues that automated testing may miss.",
+  "contact": "contact@accessiwise.com",
+  "features": "AccessiWise is a free online website accessibility scanner that performs automated WCAG 2.2 checks. It identifies potential accessibility issues, categorizes findings by severity, provides remediation recommendations, and generates an accessibility score and report. Automated results should be supplemented with manual testing.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Accessiwise",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-09-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-05T17:28:57.203Z",
+  "submission_ref": "59e24c30-f0d1-11f1-8b95-831355eba61d",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Free WCAG 2.2 Accessibility Scanner",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://accessiwise.com/scanner/"
+}
