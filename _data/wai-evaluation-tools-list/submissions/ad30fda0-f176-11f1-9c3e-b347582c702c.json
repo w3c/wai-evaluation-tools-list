@@ -1,0 +1,54 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Component",
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "support@wcagscope.com",
+  "features": "Multi-page WCAG 2.2 AA automated pre-audit tool for web agencies. Crawls multiple pages with axe-core, deduplicates repeating violations by DOM component, and exports white-label A4 PDFs. Automated checks cover ~30%-40% of WCAG criteria and complement manual testing.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "WCAGScope",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-04",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-06T13:12:23.930Z",
+  "submission_ref": "ad30fda0-f176-11f1-9c3e-b347582c702c",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "WCAGScope",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://wcagscope.com/?utm_source=w3c_wai&utm_medium=directory&utm_campaign=wcagkit"
+}
