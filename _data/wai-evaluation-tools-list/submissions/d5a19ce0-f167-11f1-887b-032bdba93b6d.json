@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "The on-screen summary needs no sign-up. The full report is sent by email.",
+  "contact": "contact@99creatix.com",
+  "features": "Free online checker that tests one web page with Google Lighthouse plus six extra checks, then sorts the results into five tests: automated scan, keyboard, zoom, contrast and screen reader. Each problem comes with a suggested fix. Keyboard and screen reader tests include steps to run by hand.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "99creatix",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-23",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-06T11:26:09.326Z",
+  "submission_ref": "d5a19ce0-f167-11f1-887b-032bdba93b6d",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "99creatix Website Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://99creatix.com/tools/accessibility-checker/"
+}
