@@ -1,0 +1,56 @@
+{
+  "a11yloc": "https://usefixlist.com/accessibility-statement",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "",
+  "contact": "hello@usefixlist.com",
+  "features": "Scans a website in a real browser with axe-core for WCAG 2.1 and 2.2 AA issues, plus broken links, SEO and security checks. Shows a 0-100 health score, each issue in plain words with the exact elements, and an ordered fix plan. Free 5-page scan without signup; paid plans scan up to 400 pages daily. Free Chrome extension checks the open page.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "FixList",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-05",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-06T14:06:22.206Z",
+  "submission_ref": "375ab1e0-f17e-11f1-894c-b57417253765",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "FixList",
+  "type": [
+    "Browser plugin",
+    "Online tool"
+  ],
+  "website": "https://usefixlist.com"
+}
