@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "https://evenscout.ai/accessibility.html",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "hello@evenscout.ai",
+  "features": "EvenScout tests websites against WCAG 2.2 A and AA. Automated checks (axe-core and HTML_CodeSniffer) run on up to 10 key pages, with a keyboard walk (traps, visible focus) and a 320 px reflow check; AI agents then review judgement-type criteria. Each finding has the element, evidence and a fix. Free scan; paid audits.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "EvenScout",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-27",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-11-28T21:14:09.052Z",
+  "submission_ref": "a6ae95c0-eb70-11f1-96dc-7d48fcb0fec8",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "EvenScout",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://evenscout.ai/"
+}
