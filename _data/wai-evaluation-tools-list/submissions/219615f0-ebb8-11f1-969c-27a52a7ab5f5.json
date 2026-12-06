@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Submitted by Paul Sussex, the developer. This tool checks colour contrast, rather than providing a complete accessibility audit. Cases involving backgrounds that cannot be confirmed are marked for manual review.",
+  "contact": "hello@susnet.co.uk",
+  "features": "Checks text contrast on a public webpage in desktop or mobile layouts and marks results on a screenshot. It reports WCAG AA and AAA contrast results, flags uncertain backgrounds for manual review, and exports CSV results. A colour-pair checker is also included. Free to use without an account.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Susnet",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-11-29T05:45:49.519Z",
+  "submission_ref": "219615f0-ebb8-11f1-969c-27a52a7ab5f5",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Susnet Colour Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://susnet.co.uk/resources/contrast-checker/"
+}
