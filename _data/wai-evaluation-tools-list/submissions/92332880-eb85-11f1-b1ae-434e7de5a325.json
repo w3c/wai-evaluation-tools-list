@@ -1,0 +1,51 @@
+{
+  "a11yloc": "https://bfsgradar.de/barrierefreiheit",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "comments": "German-language tool (interface, reports and fix guidance in German) for shops affected by the BFSG, the German implementation of the European Accessibility Act.",
+  "contact": "hallo@bfsgradar.de",
+  "features": "Automated WCAG 2.1/2.2 AA monitoring for online shops in Germany (BFSG / European Accessibility Act). Scans a sample of pages in a real browser (axe-core plus own rules), detects the shop system (Shopify, Shopware, WooCommerce and others), gives platform-specific fixes, PDF reports and weekly regression alerts. Free 5-page check without signup.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "de"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "BFSG-Radar",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-23",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-11-28T23:43:54.120Z",
+  "submission_ref": "92332880-eb85-11f1-b1ae-434e7de5a325",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "BFSG-Radar",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://bfsgradar.de"
+}
