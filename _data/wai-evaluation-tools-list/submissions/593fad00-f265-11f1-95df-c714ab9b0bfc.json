@@ -1,0 +1,53 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product"
+  ],
+  "browsers": [
+    "Chrome",
+    "Safari"
+  ],
+  "comments": "",
+  "contact": "joseph@rawsoftdata.com",
+  "desktop": [
+    "iOS",
+    "Windows",
+    "MacOS"
+  ],
+  "features": "TagPipes is a measurement intelligence platform that helps companies collect, validate, monitor and activate trustworthy analytics, advertising, conversion and consent data.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Mobile application",
+    "Source code"
+  ],
+  "provider": "rawsoft",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2016-03-25",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-07T17:40:52.816Z",
+  "submission_ref": "593fad00-f265-11f1-95df-c714ab9b0bfc",
+  "title": "TagPipes",
+  "type": [
+    "Online tool",
+    "Server-side integration",
+    "Programming tool plugin / IDE"
+  ],
+  "website": "https://tagpipes.com"
+}
