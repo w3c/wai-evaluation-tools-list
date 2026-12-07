@@ -1,0 +1,55 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product",
+    "Restricted or password protected pages"
+  ],
+  "comments": "Results are also mapped to EN 301 549 (clause 9) for the European Accessibility Act and the German BFSG. Luentis does not modify the tested site and is not an overlay.",
+  "contact": "contact@luentis.com",
+  "features": "Luentis checks websites against WCAG 2.2 AA with axe-core in a headless browser, explains each finding in plain language with the affected element and a suggested fix, and monitors sites over time. Free homepage scan without sign-up; paid plans scan up to 250 pages. Mapped to EN 301 549. No overlay: reports only what automated tests can detect.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    "de",
+    "nb"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Luentis",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-07T08:00:36.566Z",
+  "submission_ref": "49256050-f214-11f1-8abb-df325129eb5f",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Luentis",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://luentis.com/en/"
+}
