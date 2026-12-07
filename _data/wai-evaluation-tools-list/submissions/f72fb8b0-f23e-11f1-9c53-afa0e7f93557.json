@@ -1,0 +1,50 @@
+{
+  "a11yloc": "https://vitrinote.eu/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "hello@vitrinote.eu",
+  "features": "Free online scan of five key pages of an online shop (home, product, cart, a policy page, one more) using axe-core. Plain-language report: who each issue affects, where it is, how to fix it in Shopify or WooCommerce, mapped to WCAG and EN 301 549. Optional paid EAA accessibility statement generator.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Vitrinote",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-07",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-07T13:06:07.419Z",
+  "submission_ref": "f72fb8b0-f23e-11f1-9c53-afa0e7f93557",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Vitrinote",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://vitrinote.eu"
+}
