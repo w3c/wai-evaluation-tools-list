@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "The tool scans whole PDF files for selected structural and metadata signals. Its results are intended for initial screening and manual follow-up.",
+  "contact": "support@tinytoolpad.com",
+  "features": "A free browser-based tool for first-pass PDF accessibility checks. It screens up to 50 PDF files per batch locally and exports findings to CSV for manual follow-up.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "TinyToolPad",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-06",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-07T14:46:17.831Z",
+  "submission_ref": "f5abcf70-f24c-11f1-b253-8dd056820709",
+  "technology": [
+    "PDF"
+  ],
+  "title": "TinyToolPad PDF Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://tinytoolpad.com/pdf-accessibility-checker/"
+}
