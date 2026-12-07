@@ -1,0 +1,62 @@
+{
+  "a11yloc": "https://tagallypro.axeptdesign.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "TagAlly Pro is a panel (UXP plugin) for Adobe InDesign 2025 or newer on macOS and Windows, so it evaluates the document inside the authoring tool, before the PDF is exported. It covers PDF/UA-1 (ISO 14289-1) and WCAG 2.1; every finding cites its Matterhorn Protocol checkpoint or WCAG success criterion. PDF/UA is not among the standard checkboxes, so we mention it here. After export it validates the tagged PDF with veraPDF and writes a conformance report. There is no type for authoring-tool plugins, so we chose Desktop application. The free, check-only edition, TagAlly Check, is submitted separately.",
+  "contact": "tagallypro@axeptdesign.com",
+  "desktop": [
+    "Windows",
+    "MacOS"
+  ],
+  "features": "TagAlly Pro is a panel for Adobe InDesign. It checks the open document against PDF/UA, repairs most findings with one click, exports the tagged PDF and validates it with veraPDF, producing a conformance report. TagAlly Check is the free edition: it checks and explains, but does not repair.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "nl",
+    "pt-BR",
+    "pl",
+    "da",
+    "sv"
+  ],
+  "license": [
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "axeptDESIGN",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-08-10",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-07T11:21:28.759Z",
+  "submission_ref": "58cdcb70-f230-11f1-bb17-73ae7a208c07",
+  "technology": [
+    "PDF"
+  ],
+  "title": "TagAlly Pro",
+  "type": [
+    "Desktop application"
+  ],
+  "website": "https://tagallypro.axeptdesign.com/install"
+}
