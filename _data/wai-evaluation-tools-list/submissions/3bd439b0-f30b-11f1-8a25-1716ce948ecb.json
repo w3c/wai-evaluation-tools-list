@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "rgaalab@gmail.com",
+  "features": "French-language web accessibility tool for planning manual assessments against the RGAA. It examines the HTML of a page to suggest criteria to verify, provides interactive practice exercises, and exports requirements and test cases to SquashTM or test cases to Azure DevOps.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "fr"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "RGAALAB",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-08",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-08T13:28:19.915Z",
+  "submission_ref": "3bd439b0-f30b-11f1-8a25-1716ce948ecb",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "RGAALAB",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.rgaalab.fr/"
+}
