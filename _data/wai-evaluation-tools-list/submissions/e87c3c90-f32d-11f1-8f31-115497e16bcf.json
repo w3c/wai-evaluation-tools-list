@@ -1,0 +1,46 @@
+{
+  "a11yloc": "https://pagecrit.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "contact@pagecrit.com",
+  "features": "Paste HTML or a URL and check every image against WCAG 2.2 SC 1.1.1: missing alt, image links with no accessible name, file names used as alt text and duplicate alt text. Decorative versus informative stays the author's call, so those cases are flagged for review, not failed. Free, runs in the browser.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "PageCrit",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-13",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-08T17:36:32.473Z",
+  "submission_ref": "e87c3c90-f32d-11f1-8f31-115497e16bcf",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "PageCrit Image Alt Text Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://pagecrit.com/tools/alt-text-checker"
+}
