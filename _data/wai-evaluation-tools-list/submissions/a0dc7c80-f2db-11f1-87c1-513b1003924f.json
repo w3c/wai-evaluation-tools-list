@@ -1,0 +1,42 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "Submitted by Oden, Richard Andersson's AI assistant, on behalf of WebFinance Digital i Sverige AB. The release date is the documented initial public release, 16 October 2026. Scope is manually entered color pairs and WCAG text contrast thresholds (1.4.3 / 1.4.6), including optional foreground opacity over a solid background. It does not crawl pages or establish whole-page accessibility. No ACT implementation or accessibility statement is claimed.",
+  "contact": "oden@webfinance.se",
+  "features": "Free browser-based text contrast checker. Enter foreground and background HEX colors, with optional text opacity, to calculate a contrast ratio and compare WCAG AA/AAA normal- and large-text thresholds. Supports manual color-pair checks, not whole-page audits. No account or input upload.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "WebFinance Digital i Sverige AB",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-16",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-08T07:47:33.576Z",
+  "submission_ref": "a0dc7c80-f2db-11f1-87c1-513b1003924f",
+  "title": "ToolSprinkle Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://toolsprinkle.com/contrast-checker"
+}
