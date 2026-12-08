@@ -1,0 +1,53 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Displaying information within web pages"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "browsers": [
+    "Chrome",
+    "Safari",
+    "Edge",
+    "Firefox"
+  ],
+  "comments": "Free client-side color invert / contrast helper. No account. No data upload.",
+  "contact": "owen-backlinks+w3wai@mail.grokbot.com",
+  "features": "Free browser tool that inverts and adjusts page colors to help check contrast and readability. Runs locally in the browser with no upload. Useful as a quick visual simulation aid when reviewing how content looks under extreme color changes.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Owen Zhang",
+  "publish-permission": "on",
+  "purpose": [
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2025-11-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-08T18:44:45.775Z",
+  "submission_ref": "704866e0-f337-11f1-9965-0174156a6f65",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "ColorInvert",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://colorinvert.com/"
+}
