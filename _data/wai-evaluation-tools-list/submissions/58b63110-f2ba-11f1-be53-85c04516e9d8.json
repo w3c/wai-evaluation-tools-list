@@ -1,0 +1,57 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Component"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "",
+  "contact": "wendid240@gmail.com",
+  "desktop": [
+    "Windows"
+  ],
+  "features": "With AI Manga Generator, creators can describe a scene and explore its visual possibilities through generated manga. Colorful scenes offer a way to explore mood and atmosphere while developing a story concept.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "zh-hans",
+    "en"
+  ],
+  "license": [
+    "Free",
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "mt tech",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-05",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-08T03:49:19.137Z",
+  "submission_ref": "58b63110-f2ba-11f1-be53-85c04516e9d8",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "AI-powered comic maker",
+  "type": [
+    "Desktop application",
+    "Mobile application",
+    "Online tool"
+  ],
+  "website": "https://aimangagenerator.org"
+}
