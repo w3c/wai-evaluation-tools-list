@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "",
+  "contact": "wendid240@gmail.com",
+  "desktop": [
+    "Windows"
+  ],
+  "features": "For video localization, Subtitle Translator helps users translate existing subtitles into more than one hundred languages. Product demonstrations become easier to follow across languages when captions explain the steps shown onscreen.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "mt tech",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-05",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-08T09:39:28.482Z",
+  "submission_ref": "4341d420-f2eb-11f1-a92b-a10e8d29340d",
+  "technology": [
+    "HTML / XHTML",
+    "CSS",
+    "PDF"
+  ],
+  "title": "Translate product demonstration captions",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://translatesubtitle.org/"
+}
