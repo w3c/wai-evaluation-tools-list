@@ -1,0 +1,50 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Validates PDF/UA-1 (ISO 14289-1), PDF/UA-2 (ISO 14289-2), and WCAG 2.1 PDF techniques via veraPDF 1.30; includes a website PDF scanner for linked PDFs plus automated structural remediation and visual Alt-Text/reading-order review.",
+  "contact": "support@fixpdfua.com",
+  "features": "Web-based PDF/UA-1 (ISO 14289-1) and PDF/UA-2 (ISO 14289-2) accessibility validator, website PDF scanner, and remediation tool powered by veraPDF. Offers free browser-based PDF/UA and WCAG PDF checking with plain-English diagnostics, visual tag overlays, guided Alt-Text/heading review, and structural PDF remediation.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Commercial (paid remediation exports)"
+  ],
+  "product": [
+    "Website",
+    "Document"
+  ],
+  "provider": "FixPDFUA",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-08",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-08T07:59:52.719Z",
+  "submission_ref": "596cc1f0-f2dd-11f1-a466-795e9433c851",
+  "technology": [
+    "PDF"
+  ],
+  "title": "FixPDFUA",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://fixpdfua.com"
+}
