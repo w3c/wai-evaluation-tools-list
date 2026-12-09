@@ -1,0 +1,56 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Also available to AI apps (Claude, ChatGPT and others) through an MCP server at https://simpleandpretty.co/web-checks/mcp.",
+  "contact": "hello@simpleandpretty.co",
+  "features": "Free online check of a single web page against WCAG 2.2 A and AA, using axe-core plus keyboard, menu, reflow and text-spacing tests in a real phone browser. Groups issues by cause, with screenshots and step-by-step fix guides. No sign-up. In English, Spanish, French, German, Italian and Portuguese.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "it",
+    "pt"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Simple & Pretty",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-27",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-09T15:20:40.377Z",
+  "submission_ref": "17deda90-f3e4-11f1-96ad-273ea970aef7",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Accessibility check (S&P web checks)",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://simpleandpretty.co/web-checks/accessibility"
+}
