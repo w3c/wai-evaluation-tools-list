@@ -1,0 +1,55 @@
+{
+  "a11yloc": "https://www.rebixodds.com/affiliates",
+  "actrules": "https://www.rebixodds.com/affiliates",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "browsers": [
+    "Safari"
+  ],
+  "comments": "https://www.rebixodds.com/affiliates",
+  "contact": "marketing@rebix.ai",
+  "desktop": [
+    "iOS"
+  ],
+  "features": "RebixOdds is an AI sports analysis app for iPhone. It removes the sportsbook's margin to estimate true chances, measures how parlay legs affect each other.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "EPUB Accessibility 1.1"
+  ],
+  "language": [
+    "en",
+    ""
+  ],
+  "license": [
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Mobile application"
+  ],
+  "provider": "AI sports analysis",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2025-10-25",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-09T19:54:04.607Z",
+  "submission_ref": "498db4f0-f40a-11f1-8d84-61c5af96e0be",
+  "title": "RebixOdds",
+  "type": [
+    "Browser plugin",
+    "Mobile application",
+    "Online tool"
+  ],
+  "website": "https://www.rebixodds.com"
+}
