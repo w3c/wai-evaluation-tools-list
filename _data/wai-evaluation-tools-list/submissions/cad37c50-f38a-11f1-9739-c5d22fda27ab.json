@@ -1,0 +1,57 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Scope notes for the reviewer, in case they matter for inclusion:\r\n\r\nThis is an evaluation tool. Its primary job is to report PDF/UA and WCAG 2.1 findings inside the browser, with the Matterhorn failure condition, the page number and the PDF object reference for every finding, and a 47-item manual review list for what a machine cannot decide.\r\n\r\nThe paid one-time plan does include remediation: deterministic fixes for the high-frequency machine issues, with read-back verification, plus alt-text, heading-tree and table-scope repair tabs. I am flagging that explicitly because the inclusion rules exclude tools whose primary purpose is changing content directly to improve accessibility. Remediation here is secondary to evaluation, and the evaluation half is fully usable without paying.\r\n\r\nFinal conformance is not claimed. 19 of the 87 machine-testable Matterhorn 1.1 failure conditions are covered (21.8%), plus 2 advisory checks; the remaining 47 failure conditions need human judgement, and a conformance claim still needs a third-party validator such as veraPDF or PAC.\r\n\r\nThe tool is browser-local: files are read with the File API, parsed in a web worker, and never uploaded. There is no upload endpoint.",
+  "contact": "support@taglint.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux",
+    "Other"
+  ],
+  "features": "TagLint checks a PDF for PDF/UA and WCAG 2.1 issues in the browser tab: the file is parsed locally and never uploaded. It reports 19 of the 87 machine-testable Matterhorn 1.1 failure conditions (21.8%) plus 2 advisory checks, each with its condition, page and PDF object reference, and lists 47 items that need human review.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    "de"
+  ],
+  "license": [
+    "Free",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Craftstead",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-09",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-09T04:41:25.909Z",
+  "submission_ref": "cad37c50-f38a-11f1-9739-c5d22fda27ab",
+  "technology": [
+    "PDF"
+  ],
+  "title": "TagLint",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://taglint.com/pdf-accessibility-checker"
+}
