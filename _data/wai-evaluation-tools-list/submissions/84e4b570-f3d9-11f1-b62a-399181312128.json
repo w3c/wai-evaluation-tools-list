@@ -1,0 +1,50 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "office@natcroft.com",
+  "features": "Checks every site in a portfolio for accessibility on a schedule, with security, performance, SEO and cookie consent. Each problem appears once, with its WCAG criterion, affected pages and how to fix it. Each scan is compared with the last, so regressions show at once. It takes the repeatable checks, freeing people for those that need judgement.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Natcroft Ltd",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-04-18",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-09T14:04:58.823Z",
+  "submission_ref": "84e4b570-f3d9-11f1-b62a-399181312128",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Page Lookout",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://pagelookout.com/"
+}
