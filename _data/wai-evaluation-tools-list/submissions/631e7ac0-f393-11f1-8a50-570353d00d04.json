@@ -1,0 +1,50 @@
+{
+  "a11yloc": "https://studiolnc.dev/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Free during early access. Results include platform-specific fix guidance for Shopify, WordPress, Webflow, Wix, Squarespace and Next.js.",
+  "contact": "hello@studiolnc.dev",
+  "features": "Free online accessibility checker for any web page. Runs automated WCAG checks (Google Lighthouse with Deque's axe-core) and reports issues such as low contrast, missing alt text, unlabeled links, buttons and form fields, and heading order. Each failing element gets a specific fix, including passing color values and platform steps.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "StudioLNC",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-09",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-09T05:42:57.388Z",
+  "submission_ref": "631e7ac0-f393-11f1-8a50-570353d00d04",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "StudioLNC Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://studiolnc.dev/tools/accessibility-checker"
+}
