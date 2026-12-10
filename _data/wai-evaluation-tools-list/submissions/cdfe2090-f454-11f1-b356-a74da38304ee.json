@@ -1,0 +1,65 @@
+{
+  "a11yloc": "https://tagproof.berylapps.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product"
+  ],
+  "browsers": [
+    "Chrome",
+    "Safari",
+    "Edge",
+    "Firefox"
+  ],
+  "comments": "Evaluates PDF/UA-1 (ISO 14289-1), PDF/UA-2 (ISO 14289-2), WTPDF 1.0 Accessibility, EN 301 549, and WCAG 2.1 AA (1.4.3 contrast) via Official veraPDF 1.30.4. Exports W3C EARL 1.0 JSON-LD, HTML, and CSV (Site PDF Triage) reports. Supports EN/DE/FR/NL interfaces.",
+  "contact": "support@berylapps.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Browser-based PDF accessibility evaluator powered by Official veraPDF. Audits PDFs against ISO 14289-1 (PDF/UA-1), ISO 14289-2 (PDF/UA-2), WTPDF 1.0, and WCAG 2.1 AA contrast, surfaces W3C ACT cantTell review items, scans site-wide PDFs, and exports W3C EARL 1.0 JSON-LD/HTML reports. Unlimited free audits, no login.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Document"
+  ],
+  "provider": "BerylApps",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-09",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-10T04:47:29.561Z",
+  "submission_ref": "cdfe2090-f454-11f1-b356-a74da38304ee",
+  "technology": [
+    "PDF"
+  ],
+  "title": "TagProof PDF/UA Evaluator",
+  "type": [
+    "Online tool",
+    "Command-line / CI"
+  ],
+  "website": "https://tagproof.berylapps.com"
+}
