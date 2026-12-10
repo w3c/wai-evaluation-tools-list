@@ -1,0 +1,55 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "browsers": [
+    "Chrome",
+    "Firefox"
+  ],
+  "comments": "Automated checks cover only a few WCAG success criteria (mainly 1.1.1, 1.4.3, 1.4.4, 3.1.1 and name/label checks); the tool does not show that a page conforms to WCAG. Every check and the PDF export are free; the paid plan adds report branding and editing.",
+  "contact": "kelvariondev@gmail.com",
+  "features": "Checks the open page for common accessibility and SEO problems (alt text, contrast, form labels, link names and more), boxes them on a screenshot, explains each in plain words, scores the page and exports a PDF report. Automated checks only; manual testing is still needed.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Kelvarion",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-06",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-10T03:12:36.232Z",
+  "submission_ref": "8c811080-f447-11f1-a007-d796ec92e4a2",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Client Audit",
+  "type": [
+    "Browser plugin"
+  ],
+  "website": "https://kelvarionworks.com/client-audit/"
+}
