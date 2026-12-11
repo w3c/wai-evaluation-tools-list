@@ -1,0 +1,54 @@
+{
+  "a11yloc": "https://normaro.eu/en/legal/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "The free home page check requires registration. The full report costs €6 for the first page and €1 for each further page; there is no subscription.",
+  "contact": "hello@normaro.eu",
+  "features": "Automated pre-check of selected web pages against WCAG 2.2 A and AA, using axe-core plus keyboard, zoom and reflow tests. Reports list findings with code excerpts and a checklist for manual review. A free axe-core check covers the home page. It is not an audit and does not change the tested site.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pl",
+    "ru"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Raman Navarych (Normaro)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-04",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-11T10:26:25.660Z",
+  "submission_ref": "51aa53c0-f54d-11f1-81b2-33862bac5aaf",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Normaro",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://normaro.eu/en"
+}
