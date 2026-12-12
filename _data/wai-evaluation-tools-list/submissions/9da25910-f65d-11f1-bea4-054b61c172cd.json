@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "miranfecom@gmail.com",
+  "features": "Calculates the WCAG contrast ratio of a text color and its background and shows pass or fail for normal text, large text and UI components at levels AA and AAA. Supports translucent colors, shows a live preview and suggests the closest passing color. Runs in the browser without an account. The page carries ads.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    "pt-BR",
+    "es"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Miranfe",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-12",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-12T18:55:36.225Z",
+  "submission_ref": "9da25910-f65d-11f1-bea4-054b61c172cd",
+  "title": "Miranfe Color Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://developers.miranfe.com/tools/contrast-checker/"
+}
