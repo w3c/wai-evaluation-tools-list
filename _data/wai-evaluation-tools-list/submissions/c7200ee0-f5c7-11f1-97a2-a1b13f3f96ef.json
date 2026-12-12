@@ -1,0 +1,54 @@
+{
+  "a11yloc": "https://celsari.com/accessibility/",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "The checker covers four basic checks only (tags, real text, a document title, and a declared language), so it is meant as a quick first pass before a full review.",
+  "contact": "matt@celsari.com",
+  "desktop": [
+    "Android",
+    "iOS",
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Free PDF checker that runs in your browser, so the file never leaves your computer. It checks four basics a screen reader needs: tags, real text instead of a scanned image, a document title, and a declared language. A quick first pass, not a full WCAG review. One PDF at a time, up to 200 pages and 40 MB. No sign-up.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Celsari",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-22",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-12T01:03:01.326Z",
+  "submission_ref": "c7200ee0-f5c7-11f1-97a2-a1b13f3f96ef",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Celsari Free PDF Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://celsari.com/pdf-accessibility-checker/"
+}
