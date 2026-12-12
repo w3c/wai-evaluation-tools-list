@@ -1,0 +1,51 @@
+{
+  "a11yloc": "https://eaaevidence.com/accessibility-statement",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "comments": "The ACR also maps findings to EN 301 549. Contact: support@eaaevidence.com",
+  "contact": "support@eaaevidence.com",
+  "features": "Scans websites with axe-core, records the manual assessment of the WCAG 2.2 criteria automation cannot decide, and generates a dated accessibility statement (EAA Art. 13 / Annex V) and an Accessibility Conformance Report in the agency's own name, regenerated on every release. A scan is evidence, not a conformance verdict.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "NestLab Tech",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-27",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-12T17:18:09.465Z",
+  "submission_ref": "00b19290-f650-11f1-b49a-8793c3556eaa",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "EAA Evidence",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://eaaevidence.com"
+}
