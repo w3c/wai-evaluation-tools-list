@@ -1,0 +1,46 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "This listing covers the free checker at the URL above. It evaluates the entire PDF and provides a report without changing the file. No account or purchase is required. Each PDF can be up to 200 pages and 50 MiB. The limit is three checks per browser per day, with shared network limits. PDF Hound offers repairs as a separate, optional service.",
+  "contact": "hello@pdfhound.com",
+  "features": "Upload a PDF to check for missing tags, a missing title or language, images without descriptions, and text that cannot be extracted. PDF Hound runs automated PDF/UA-1 and WCAG 2.2 checks without changing the file. Read the report online or download it as a PDF. Reading order and the usefulness of image descriptions still need human review.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "PDF Hound",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-03",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-12T20:46:05.074Z",
+  "submission_ref": "0cb9fe20-f66d-11f1-86a2-5131881f8d24",
+  "technology": [
+    "PDF"
+  ],
+  "title": "PDF Hound Free PDF Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://pdfhound.com/pdf-accessibility-checker"
+}
