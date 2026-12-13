@@ -1,0 +1,52 @@
+{
+  "a11yloc": "",
+  "actrules": "https://a1y-technology.github.io/act-implementation-report/accessfy.earl.json",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Same audit engine as our Chrome extension and VS Code extension (submitted today) and the ACT Rules implementation report submitted via w3c/wcag-act-rules#459.",
+  "contact": "info@accessfy.ai",
+  "features": "Online tool: enter a public web address and get a WCAG 2.2 report in seconds, with no account needed. Findings are mapped to WCAG success criteria with element-level evidence and an accessibility score. Automated checks do not replace manual testing.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "tr",
+    "nl"
+  ],
+  "license": [
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "A1Y TECHNOLOGY LTD (accessfy.ai)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-10",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-13T04:17:15.906Z",
+  "submission_ref": "14359620-f6ac-11f1-8123-efb9cb3feb85",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "accessfy.ai Quick Accessibility Audit",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://app.accessfy.ai/speed-audit"
+}
