@@ -1,0 +1,52 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "accessibility@qilivo.com",
+  "features": "Enter two opaque sRGB colors as HEX values. Choose normal or large text at WCAG AA or AAA, or a user interface component. The checker shows the contrast ratio, the required minimum and a pass or fail result based on the unrounded ratio. It checks one color pair at a time in your browser.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt-BR",
+    "hi",
+    "ja",
+    "ko",
+    "nl",
+    "pl"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Qilivo",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-12",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-13T22:34:54.305Z",
+  "submission_ref": "6adfc510-f745-11f1-b80b-a73b8671f5ce",
+  "title": "Qilivo Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://qilivo.com/en/accessibility/contrast/"
+}
