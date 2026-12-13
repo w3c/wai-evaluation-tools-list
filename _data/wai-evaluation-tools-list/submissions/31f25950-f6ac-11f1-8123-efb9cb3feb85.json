@@ -1,0 +1,57 @@
+{
+  "a11yloc": "",
+  "actrules": "https://a1y-technology.github.io/act-implementation-report/accessfy.earl.json",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Same audit engine as our Chrome extension, VS Code extension and online Quick Accessibility Audit (submitted today) and the ACT Rules implementation report submitted via w3c/wcag-act-rules#459.",
+  "contact": "info@accessfy.ai",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Command-line tool and MCP server for WCAG 2.2 checks. Audit a URL, a list of URLs, a sitemap or a local HTML file from the terminal or a CI pipeline, and save HTML, PDF or SARIF reports. The MCP server lets AI assistants such as Claude, Cursor or VS Code run the same audits.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "tr"
+  ],
+  "license": [
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "A1Y TECHNOLOGY LTD (accessfy.ai)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-13",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-13T04:18:05.797Z",
+  "submission_ref": "31f25950-f6ac-11f1-8123-efb9cb3feb85",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "accessfy.ai CLI and MCP server (@accessfy/mcp)",
+  "type": [
+    "Command-line / CI"
+  ],
+  "website": "https://www.npmjs.com/package/@accessfy/mcp"
+}
