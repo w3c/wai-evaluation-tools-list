@@ -1,0 +1,46 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "Single-check tool: colour contrast only (1.4.3 / 1.4.11). It does not modify the site being checked.",
+  "contact": "wyx_001245@sina.com",
+  "features": "Free browser-based colour contrast checker for WCAG 2.2 AA/AAA. Enter or pick a text colour and a background colour (hex, shorthand hex, or rgb()); it shows the measured contrast ratio, whether 1.4.3 (4.5:1) and 1.4.11 (3:1) pass, and proposes the nearest colour that does, with the exact ratio. No sign-up, no upload, runs entirely in the page; the ",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    ""
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Lavmio",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-07",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-11T04:24:54.429Z",
+  "submission_ref": "d0af24d0-f51a-11f1-af21-57c03a5cddc9",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Lavmio Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://lavmio.com/"
+}
