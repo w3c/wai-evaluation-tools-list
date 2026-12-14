@@ -1,0 +1,48 @@
+{
+  "a11yloc": "https://sentinela.systems/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "hello@sentinela.systems",
+  "features": "Sentinela checks online stores (Shopify, WooCommerce, Shopware, PrestaShop) and other websites against WCAG 2.2 A and AA. It samples pages by type, renders them at 1366 and 320 px, runs axe-core plus its own keyboard, accessibility-tree and purchase-flow checks, and gives a scored report with fix suggestions and scan-to-scan comparison.\r\n",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Codingart Co., Ltd",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-10T13:34:50.663Z",
+  "submission_ref": "798f2370-f49e-11f1-b75b-b7a49f1d69ef",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Sentinela",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://sentinela.systems"
+}
