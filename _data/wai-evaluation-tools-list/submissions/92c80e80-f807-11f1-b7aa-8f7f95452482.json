@@ -1,0 +1,61 @@
+{
+  "a11yloc": "https://seviranta.com/en/accessibility-statement",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "info@seviranta.com",
+  "features": "Seviranta checks websites against WCAG 2.1 and 2.2 AA with axe-core in a real browser. Each finding shows its severity, the pages it occurs on, an example from your own code and the fix. Paid plans re-scan the whole site weekly or daily, alert on new issues and keep a dated report history (PDF/JSON). A one-page scan is free, no account needed.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    "nl",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "pl",
+    "sv",
+    "da",
+    "cs",
+    "nb",
+    "fi"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Seviranta (1Star BV)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-06-09",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-14T21:44:43.625Z",
+  "submission_ref": "92c80e80-f807-11f1-b7aa-8f7f95452482",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Seviranta",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://seviranta.com/en"
+}
