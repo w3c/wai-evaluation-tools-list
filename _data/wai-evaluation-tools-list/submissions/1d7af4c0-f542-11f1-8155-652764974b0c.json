@@ -1,0 +1,37 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "info@uvstoolhub.com",
+  "features": "Check contrast between a text color and a flat background. Enter the two colors or sample colors from an image, then read the contrast ratio and the results for normal and large text. The comparison runs in the browser and evaluates one color pair at a time.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "UVs Tool Hub",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-09-30",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-11T09:06:13.644Z",
+  "submission_ref": "1d7af4c0-f542-11f1-8155-652764974b0c",
+  "title": "UVs Image Color Picker & Palette Generator — Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://uvstoolhub.com/tools/image-color-picker/"
+}
