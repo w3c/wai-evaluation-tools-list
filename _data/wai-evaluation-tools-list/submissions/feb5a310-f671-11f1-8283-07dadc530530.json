@@ -1,0 +1,47 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "info@massive-designs.com",
+  "features": "An online website evaluation tool that analyzes web pages for potential accessibility issues and provides actionable findings to help website owners identify areas for improvement in digital accessibility.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en",
+    ""
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Massive Designs",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-08-13",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-12T21:21:29.025Z",
+  "submission_ref": "feb5a310-f671-11f1-8283-07dadc530530",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Massive Designs Free Website Audit",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://massive-designs.com/website-audit/"
+}
