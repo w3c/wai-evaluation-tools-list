@@ -1,0 +1,55 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "Source code (MIT): https://github.com/Stan69000/rgaa-audit . Chrome Web Store: https://chromewebstore.google.com/detail/rgaa-audit/aiaiblaemmjcfeeobpjagdajbgbcabai . Coverage of the 106 RGAA criteria: 28 automated, 20 partial (flagged for manual check), 58 manual.",
+  "contact": "contact@lesingedunumerique.fr",
+  "features": "Open-source RGAA 4.1.2 pre-audit (French standard based on WCAG 2.1). Chrome extension for the current page, Playwright CLI for several pages and CI, with keyboard, zoom, reflow and contrast simulations. HTML, JSON and CSV reports, pre-filled official audit grid. A starting point before a human audit, not a conformity claim.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "fr"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Le Singe du Numérique (French non-profit)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-11-28",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-12T12:47:18.846Z",
+  "submission_ref": "2a91e5e0-f62a-11f1-84d8-6f3d5b280ccd",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "RGAA Audit",
+  "type": [
+    "Browser plugin",
+    "Command-line / CI"
+  ],
+  "website": "https://stan69000.github.io/rgaa-audit/"
+}
