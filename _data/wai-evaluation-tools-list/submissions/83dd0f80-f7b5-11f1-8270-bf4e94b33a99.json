@@ -1,0 +1,51 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "alexey@eaafixpack.com",
+  "features": "Open-source MIT CLI and GitHub Action for checking static HTML builds and live URLs against 14 deterministic WCAG 2.2 AA and EU European Accessibility Act rules. Zero third-party dependencies, built-in SSRF guard, and JSON, Markdown, or SARIF 2.1.0 output for CI.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Source code"
+  ],
+  "provider": "EAA Fix Pack",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-12",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-14T11:57:19.864Z",
+  "submission_ref": "83dd0f80-f7b5-11f1-8270-bf4e94b33a99",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "EAA WCAG Action",
+  "type": [
+    "Online tool",
+    "Command-line / CI"
+  ],
+  "website": "https://github.com/limbslayer5/eaa-wcag-action"
+}
