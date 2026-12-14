@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Displaying information within web pages",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "BEARS is primarily an evaluation tool for content authors: it detects and explains issues in the WordPress block editor (similar to Sa11y or Editoria11y). It also offers optional repairs, but these are suggestions that the author reviews and approves one by one in the editor – nothing is changed automatically and nothing runs on the published site (not an overlay). Rule-based checks are free with no account; optional AI suggestions use the site's own AI provider. Source: https://github.com/bears-accessibility/bears-accessibility",
+  "contact": "bearsaccessibility@outlook.com",
+  "features": "WordPress block editor plugin that checks content while authors write: alt text, link text, headings, tables, font size, colour contrast and language of parts. Each issue is highlighted in the editor and explained with a WCAG reference. Optional fixes are applied only after the author approves a preview.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en",
+    "hu",
+    ""
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Kristóf Varga, Balázs Csontos",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-14",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-14T10:18:28.465Z",
+  "submission_ref": "b4796610-f7a7-11f1-b856-45d893442bb1",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "BEARS – Block Editor Accessibility Repair System",
+  "type": [
+    "CMS plugin"
+  ],
+  "website": "https://wordpress.org/plugins/bears-accessibility/"
+}
