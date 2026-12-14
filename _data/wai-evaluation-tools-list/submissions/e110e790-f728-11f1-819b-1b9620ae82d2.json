@@ -1,0 +1,42 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "lancersprivatelimited@gmail.com",
+  "features": "Enter text and background HEX colors to check their contrast ratio. The checker compares the unrounded ratio with WCAG AA and AAA thresholds for normal and large text. It evaluates one color pair at a time and works in a browser without an account.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Lancers Private Limited",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-02",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-13T19:10:37.193Z",
+  "submission_ref": "e110e790-f728-11f1-819b-1b9620ae82d2",
+  "title": "MyToolTab Color Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://mytooltab.com/tools/color-contrast-checker/"
+}
