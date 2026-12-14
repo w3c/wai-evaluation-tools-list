@@ -1,0 +1,54 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "The source code, command-line installation instructions and technical documentation are available at https://github.com/EqualDoX/DoX-Validate.",
+  "contact": "matthis.ehrhardt@equaldox.de",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "DoX-Validate is a command-line tool that checks PDF files for accessibility issues. It tests PDF/UA requirements and maps findings to WCAG 2.0, 2.1 and 2.2 success criteria. Its JSON reports identify failed checks and list requirements that still need human review.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "EqualDoX",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-13",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-13T07:02:29.791Z",
+  "submission_ref": "295862f0-f6c3-11f1-b942-09ad4ca4f08c",
+  "technology": [
+    "PDF"
+  ],
+  "title": "DoX-Validate",
+  "type": [
+    "Online tool",
+    "Command-line / CI"
+  ],
+  "website": "https://equaldox.de/pdf-validator"
+}
