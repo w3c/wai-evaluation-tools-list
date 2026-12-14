@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product"
+  ],
+  "comments": "npm: https://www.npmjs.com/package/@astro-a11y/astro-integration (Astro integration) and https://www.npmjs.com/package/astro-a11y (CLI). Open source (MIT). Issue texts and reports in English or French. Companion of RGAA Audit, submitted in w3c/wai-evaluation-tools-list#1626.",
+  "contact": "contact@lesingedunumerique.fr",
+  "features": "Accessibility checks for Astro sites. Scans every built page with Playwright and axe-core at the end of the Astro build or from the CLI, adds plain-language fixes, maps issues to RGAA 4.1.2 criteria, writes HTML, JSON and Markdown reports, and can fail CI on new issues.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "fr"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Le Singe du Numérique (French non-profit)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-15",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-12T13:07:33.194Z",
+  "submission_ref": "fe60b2a0-f62c-11f1-8107-e53c578e4ec4",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "astro-a11y",
+  "type": [
+    "Command-line / CI"
+  ],
+  "website": "https://github.com/Stan69000/astro-a11y"
+}
