@@ -1,0 +1,55 @@
+{
+  "a11yloc": "https://www.adaguard.io/accessibility-statement",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product",
+    "Restricted or password protected pages"
+  ],
+  "comments": "",
+  "contact": "support@adaguard.io",
+  "features": "Online checker that loads each page in a real browser, runs axe-core and 21 further checks, and reports each problem with the element, the WCAG success criterion and a suggested fix. One page free without sign-up; paid plans check whole sites, pages behind a login, scheduled re-checks, pull-request previews (GitHub App) and CI (GitHub Action, API).",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "ADAGuard (Giriprasad Patil)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-05-05",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-10T13:16:55.081Z",
+  "submission_ref": "f8765990-f49b-11f1-9839-7fbba21fa2e8",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "ADAGuard",
+  "type": [
+    "Online tool",
+    "Server-side integration",
+    "Command-line / CI"
+  ],
+  "website": "https://www.adaguard.io"
+}
