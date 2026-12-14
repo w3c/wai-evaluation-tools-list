@@ -1,0 +1,51 @@
+{
+  "a11yloc": "https://gangway.porthatch.app/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "support@porthatch.app",
+  "features": "Gangway scans every page of a website with axe-core in a real browser and groups the findings by WCAG 2.2 success criterion. Rescans confirm each fix, and results can be shared with clients through a read-only link. A free single-page check needs no account. Built for web agencies that maintain client sites.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Porthatch",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-07-22",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-10T07:36:47.459Z",
+  "submission_ref": "74925b30-f46c-11f1-ba15-4341d30a1333",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Gangway",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://gangway.porthatch.app/"
+}
