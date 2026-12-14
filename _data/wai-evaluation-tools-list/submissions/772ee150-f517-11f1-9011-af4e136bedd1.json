@@ -1,0 +1,57 @@
+{
+  "a11yloc": "https://www.adaguard.io/accessibility-statement",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product",
+    "Restricted or password protected pages"
+  ],
+  "comments": "",
+  "contact": "support@adaguard.io",
+  "features": "Checks a whole site against WCAG 2.2, including pages behind a login, in a real browser. Each problem shows where it is, the success criterion and how to fix it. Re-checks on a schedule and on pull request previews. Works in AI coding agents via MCP. Reports list what still needs manual testing.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "ADAGuard",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-04-19",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-11T04:00:55.781Z",
+  "submission_ref": "772ee150-f517-11f1-9011-af4e136bedd1",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "ADAGuard",
+  "type": [
+    "Online tool",
+    "Server-side integration",
+    "Command-line / CI",
+    "Programming tool plugin / IDE"
+  ],
+  "website": "https://www.adaguard.io"
+}
