@@ -1,0 +1,56 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "",
+  "contact": "sales@jm21.app",
+  "features": "A11yScope Enterprise helps web teams review public pages in English or Spanish. It checks the initial HTML and records manual checks. The Chrome extension checks rendered pages. Teams can export a branded report or share findings in a private portal. Automated checks alone cannot establish conformance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en",
+    "es"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "JM21 Scope",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-08",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-13T18:01:26.483Z",
+  "submission_ref": "370cd230-f71f-11f1-b795-6d843ca2a020",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "A11yScope Enterprise",
+  "type": [
+    "Browser plugin",
+    "Online tool"
+  ],
+  "website": "https://jm21.app/?lang=en"
+}
