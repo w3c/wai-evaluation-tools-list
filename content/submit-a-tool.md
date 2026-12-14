@@ -37,7 +37,7 @@ main > header { grid-column: 4 / span 4; }
 {% include box.html type="start" class="highlighted" %}
 <p><strong>W3C staff temporarily has limited availability to process submissions.</strong></p>
 
-<p>We expect to resume full support in November 2026. Thank you very much for your patience, if we are not able to process your submission until then.</p>
+<p>We expect to resume full support in February 2027. Thank you very much for your patience, if we are not able to process your submission until then.</p>
 
 {% include box.html type="end" %}
 
@@ -365,7 +365,7 @@ main > header { grid-column: 4 / span 4; }
 {% include box.html type="start" class="highlighted" %}
 <p><strong>W3C staff temporarily has limited availability to process submissions.</strong></p>
 
-<p>We expect to resume full support in November 2026. Thank you very much for your patience, if we are not able to process your submission until then.</p>
+<p>We expect to resume full support in February 2027. Thank you very much for your patience, if we are not able to process your submission until then.</p>
 
 {% include box.html type="end" %}
 
