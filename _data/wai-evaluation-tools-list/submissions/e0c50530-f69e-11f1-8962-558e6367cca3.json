@@ -1,0 +1,40 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "accounts@celsari.com",
+  "features": "Check one PDF for tags, searchable text, a document title and a language setting. The file stays on your device. No account is needed. Files can be up to 200 pages and 40 MB. Results flag issues for further review. A passing result cannot establish WCAG or PDF/UA conformance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Celsari",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-22",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-13T02:42:46.147Z",
+  "submission_ref": "e0c50530-f69e-11f1-8962-558e6367cca3",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Celsari Free PDF Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://celsari.com/pdf-accessibility-checker/"
+}
