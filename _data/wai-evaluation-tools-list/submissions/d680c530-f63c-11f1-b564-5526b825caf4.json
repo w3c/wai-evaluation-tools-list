@@ -1,0 +1,52 @@
+{
+  "a11yloc": "https://auditaligns.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "The free scan checks the home page without an account; paid plans check up to 5, 10 or 20 pages per scan. Besides accessibility, the report also covers privacy (cookie consent and privacy notices) and security headers. The report is automated guidance, not a conformance claim or certificate.",
+  "contact": "hello@auditaligns.com",
+  "features": "Online checker that runs the open-source axe-core rules on your web pages for automated WCAG 2.2 A and AA issues. The report lists the biggest barriers first, names the success criterion, marks each issue on a screenshot and suggests a fix. It also checks cookie consent and privacy notices. Automated checks find many issues, but not all.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "AuditAligns",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-07",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-12T15:00:58.244Z",
+  "submission_ref": "d680c530-f63c-11f1-b564-5526b825caf4",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "AuditAligns",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://auditaligns.com"
+}
