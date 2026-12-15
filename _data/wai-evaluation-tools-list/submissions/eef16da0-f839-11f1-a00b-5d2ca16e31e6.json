@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "hello@in.everyshopper.co.uk",
+  "features": "EveryShopper checks the HTML of a public store page for accessibility issues such as missing image descriptions, unnamed buttons and unlabelled fields. The free scan needs no account and explains each finding with suggested fixes. Optional paid monitoring compares selected pages weekly. Interactive shopping flows need manual testing.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "EveryShopper",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-13",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-15T03:45:13.082Z",
+  "submission_ref": "eef16da0-f839-11f1-a00b-5d2ca16e31e6",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "EveryShopper",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://everyshopper.co.uk/scan?url="
+}
