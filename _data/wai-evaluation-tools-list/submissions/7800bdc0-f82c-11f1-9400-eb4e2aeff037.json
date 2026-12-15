@@ -1,0 +1,59 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Component",
+    "Single page/screen"
+  ],
+  "comments": "Client-side static HTML accessibility pre-check utility using browser DOMParser; no user registration or server upload required. Clearly notes in the UI that static checks do not replace full manual or screen-reader testing.",
+  "contact": "support@htmldrag.com",
+  "features": "Free client-side HTML accessibility checker that inspects pasted HTML markup in the browser without sign-up. Checks WCAG 2.1 basics including lang and title tags, image alt text, heading levels, form labels, empty links/buttons, table headers, and obsolete tags, returning a 0-100 score and downloadable text report.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "zh-hans",
+    "zh-hant",
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "es",
+    "ko",
+    "it",
+    "ru",
+    "pt"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Source code"
+  ],
+  "provider": "HtmlDrag",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-23",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-15T02:08:50.076Z",
+  "submission_ref": "7800bdc0-f82c-11f1-9400-eb4e2aeff037",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "HtmlDrag HTML Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://htmldrag.com/tools/html-accessibility-checker"
+}
