@@ -1,0 +1,45 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Single page/screen"
+  ],
+  "browsers": [
+    "Chrome",
+    "Edge"
+  ],
+  "comments": "Release date refers to the December 14, 2026 report update (US Eastern time).",
+  "contact": "adaflags.team@gmail.com",
+  "features": "ADAflags checks a public page’s source HTML for titles, language, image alternatives, form labels, link and button names, and frame titles. Users can download findings and recheck fixes. A separate browser inspector checks rendered content, including text contrast and controls added by scripts.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "ADAflags",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-14",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-15T04:42:10.900Z",
+  "submission_ref": "e41f1140-f841-11f1-a317-6931b4a3443c",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "ADAflags",
+  "type": [
+    "Browser plugin",
+    "Online tool"
+  ],
+  "website": "https://adaflags.com/"
+}
