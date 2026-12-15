@@ -1,0 +1,50 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "The release date refers to the version with the client update editor. This tool checks public web pages. A scan alone cannot establish conformance.",
+  "contact": "support@a11yscope.com",
+  "features": "A11yScope checks public web pages for accessibility issues. Use the free single-page scan to review findings and suggested fixes, download a PDF and edit a plain-text update for a client. Paid plans support scheduled checks across linked pages, with changes and gaps in coverage shown separately. Manual testing is still needed.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "A11yScope (Sole Proprietorship)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-15",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-15T10:55:19.081Z",
+  "submission_ref": "04846190-f876-11f1-8a39-7541b611ed53",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "A11yScope",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.a11yscope.com/"
+}
