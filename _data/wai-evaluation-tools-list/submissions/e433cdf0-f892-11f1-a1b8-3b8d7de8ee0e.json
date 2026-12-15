@@ -1,0 +1,65 @@
+{
+  "a11yloc": "https://angoleyus.eu/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "browsers": [
+    "Chrome",
+    "Firefox"
+  ],
+  "comments": "https://wordpress.org/plugins/angoleyus-accessibility-checker-statements/",
+  "contact": "antoniotuluca1987@gmail.com",
+  "desktop": [
+    "Windows"
+  ],
+  "features": "Automated WCAG 2.1 Level AA web scanner, Chrome/Firefox extensions, and WordPress plugin checking contrast, alt text, form labels, headings, and skip links without overlays. Includes an EU EAA/BFSG/ADA statement generator. Covers automated checks (~30-40%); pair with manual testing.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "fr",
+    "ro",
+    "de"
+  ],
+  "license": [
+    "Free",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "ANGOLEYUS STUDIO",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-15",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-15T14:22:00.271Z",
+  "submission_ref": "e433cdf0-f892-11f1-a1b8-3b8d7de8ee0e",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Angoleyus Accessibility Checker & Statement Generator",
+  "type": [
+    "Browser plugin",
+    "Online tool",
+    "CMS plugin"
+  ],
+  "website": "https://angoleyus-accessibility.vercel.app/"
+}
