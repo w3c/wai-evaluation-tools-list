@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Displaying information within web pages"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "This free checker performs four initial PDF checks only. It does not establish WCAG conformance; human review and additional testing are needed. Release date: November 22, 2026.",
+  "contact": "accounts@celsari.com",
+  "features": "Checks four initial PDF accessibility basics: tags, selectable text, a document title, and language. Runs in the browser; the PDF stays on the user’s device. This is a first check, not a full WCAG review.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Celsari (RevHarvester LLC)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-22",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-15T05:18:53.480Z",
+  "submission_ref": "04f61a80-f847-11f1-8349-bf09587c14a9",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Celsari Free PDF Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://celsari.com/pdf-accessibility-checker/"
+}
