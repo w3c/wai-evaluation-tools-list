@@ -1,0 +1,50 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Restricted or password protected pages"
+  ],
+  "comments": "",
+  "contact": "contact@kikori.dev",
+  "features": "kikori is an MCP server that evaluates web pages against WCAG in a real browser. It combines axe-core with checks that operate the page: keyboard focus, hover, viewport resizing, and opening dialogs and menus. It reports failures, items for human review, and evidence for criteria that need judgment. English and Japanese output.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "ja"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "vivil",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-14",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-15T13:30:55.492Z",
+  "submission_ref": "c173a440-f88b-11f1-a53b-5f4661edcf19",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "kikori",
+  "type": [
+    "Command-line / CI"
+  ],
+  "website": "https://kikori.dev"
+}
