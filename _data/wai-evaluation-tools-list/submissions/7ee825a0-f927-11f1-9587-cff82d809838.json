@@ -1,0 +1,54 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "comments": "Full description: Cloud API/Actor on the Apify platform that audits web pages and e-commerce storefronts with the open-source axe-core engine in a real Chrome browser. Returns one JSON/CSV row per page with impact counts (critical/serious/moderate/minor), failing rules mapped to WCAG 2.x success criteria with example element selectors, a 0-100 score, a per-site summary and an HTML report. Options: WCAG level A/AA/AAA, desktop or mobile viewport, same-domain crawl with a page cap, respects robots.txt. Automated checks only: it finds a subset of barriers and does not certify conformance. Pay per audited page ($0.02); failed or excluded pages are not charged; free Apify plan credit covers trial runs. Output: HTML report, JSON, CSV. Language: English. Type: online cloud service / API. For updates/removal: forgedatatools@outlook.com",
+  "contact": "forgedatatools@outlook.com",
+  "features": "Apify cloud Actor that audits web pages and e-commerce storefronts with open-source axe-core in a real Chrome browser. One JSON/CSV row per page: impact counts, failing rules mapped to WCAG 2.x criteria, 0-100 score, site summary, HTML report. WCAG A/AA/AAA, desktop or mobile, site crawl. Automated only; not certification. $0.02 per audited page.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "on",
+    "Commercial: pay-per-use ($0.02 per audited page) on the Apify platform; free Apify plan credit can be used for trial runs."
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Forge Data",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-05",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-16T08:05:45.338Z",
+  "submission_ref": "7ee825a0-f927-11f1-9587-cff82d809838",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "WCAG Website Accessibility Audit (axe-core) - Apify Actor",
+  "type": [
+    "Online tool",
+    "Command-line / CI"
+  ],
+  "website": "https://apify.com/forge-data/website-accessibility-audit?utm_source=w3c-wai&utm_medium=directory&utm_campaign=wai-tools-list"
+}
