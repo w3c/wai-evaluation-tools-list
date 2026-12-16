@@ -1,0 +1,52 @@
+{
+  "a11yloc": "",
+  "actrules": "https://a1y-technology.github.io/act-implementation-report/accessfy.earl.json",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "comments": "Same audit engine as our other accessfy.ai tools submitted today and the ACT Rules implementation report submitted via w3c/wcag-act-rules#459.",
+  "contact": "info@accessfy.ai",
+  "features": "GitHub Action that checks your web pages against WCAG 2.2 on every push or pull request. Give it URLs or a sitemap; the job fails when a page scores below your limit or has a critical problem. It can report only new problems against a baseline, comment on the pull request and save HTML and SARIF reports.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "A1Y TECHNOLOGY LTD (accessfy.ai)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-13",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-13T04:19:09.165Z",
+  "submission_ref": "57b789d0-f6ac-11f1-8123-efb9cb3feb85",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "accessfy.ai Accessibility Gate (GitHub Action)",
+  "type": [
+    "Command-line / CI"
+  ],
+  "website": "https://github.com/marketplace/actions/accessfy-ai-accessibility-gate"
+}
