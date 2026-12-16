@@ -1,0 +1,50 @@
+{
+  "a11yloc": "https://easykerb.com/accessibility/",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "hello@easykerb.com",
+  "features": "Opens pages of a website in a real browser, including menus and pop-ups, and checks them against WCAG 2.2 A and AA. Marks each problem on a screenshot, explains it in plain words and groups repeats into one task. Also tests keyboard use, reflow at 320 px and text spacing. Free for 5 pages without an account.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "WHYDOT LLC",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-16",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-16T12:15:41.187Z",
+  "submission_ref": "69211d30-f94a-11f1-8b04-db9a2eb79391",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Easykerb",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://easykerb.com/"
+}
