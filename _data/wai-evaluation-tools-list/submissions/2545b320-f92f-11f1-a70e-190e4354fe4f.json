@@ -1,0 +1,42 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "iris.wei@gingiris.com",
+  "features": "Gingiris Growth Tools is a free toolkit for founders, open-source maintainers and SaaS teams launching globally: 11 browser tools (GitHub README generator, GitHub star tracker, SaaS metrics and TAM calculators), 84 launch and growth guides, and 66 MIT-licensed AI agent skills for Claude Code and Cursor. Built by Iris Wei, former AFFiNE COO.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Document",
+    "Source code"
+  ],
+  "provider": "Gingiris",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-03-16",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-16T09:00:30.931Z",
+  "submission_ref": "2545b320-f92f-11f1-a70e-190e4354fe4f",
+  "title": "Gingiris Growth Tools",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://tools.gingiris.com/"
+}
