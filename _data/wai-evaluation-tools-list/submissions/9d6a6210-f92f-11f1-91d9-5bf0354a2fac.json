@@ -1,0 +1,42 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "easyaimail88@gmail.com",
+  "features": "Check source HTML for a single email before sending. This browser-based tool flags potential issues with image alt text, link names, contrast, headings, document language and layout tables. Results require manual review and do not certify accessibility or test assistive technology in an inbox.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en",
+    "es",
+    "zh-hans"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Source code"
+  ],
+  "provider": "EasyAImail",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-16T09:03:52.497Z",
+  "submission_ref": "9d6a6210-f92f-11f1-91d9-5bf0354a2fac",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "EasyAImail Email Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.easyaimail.com/tools/email-accessibility-checker"
+}
