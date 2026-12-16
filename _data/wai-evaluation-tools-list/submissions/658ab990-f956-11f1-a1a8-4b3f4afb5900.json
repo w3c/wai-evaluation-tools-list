@@ -1,0 +1,51 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "charlie@consentinelhq.com",
+  "features": "Free online checker that tests a web page against WCAG 2.2 AA using automated rules in a real browser. It lists each failing element with the success criterion and a suggested fix, and gives a score. Paid plans scan a sample of pages on a schedule and keep a dated history. No overlay or code injection.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Consentinel",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-12",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-16T13:41:29.129Z",
+  "submission_ref": "658ab990-f956-11f1-a1a8-4b3f4afb5900",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Consentinel Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.getconsentinel.com/accessibility-checker"
+}
