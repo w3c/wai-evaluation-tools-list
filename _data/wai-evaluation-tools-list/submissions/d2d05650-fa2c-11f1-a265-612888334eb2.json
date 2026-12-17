@@ -1,0 +1,62 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Restricted or password protected pages"
+  ],
+  "browsers": [
+    "Chrome",
+    "Edge",
+    "Firefox"
+  ],
+  "comments": "Available on Chrome Web Store, Microsoft Edge Add-ons, and Firefox Add-ons (v0.1.1). Supports EN 301 549 / EU EAA mapping alongside WCAG 2.0, 2.1, and 2.2 AA. Companion MIT CLI: https://github.com/ijuaner/wcag-eaa-accessibility-audit-kit",
+  "contact": "support@newideas.cc",
+  "features": "Local browser side-panel WCAG 2.2 AA and EU EAA (EN 301 549) accessibility auditor for Chrome, Edge, and Firefox. Scans live, localhost, and authenticated pages with bundled axe-core and zero cloud uploads, captures cropped element screenshots, suggests passing AA contrast hex colors, and exports white-label PDF, CSV, and Jira reports.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "NewIdeas.cc",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-09",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-17T15:16:24.757Z",
+  "submission_ref": "d2d05650-fa2c-11f1-a265-612888334eb2",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "AuditSeal",
+  "type": [
+    "Browser plugin",
+    "Online tool",
+    "Command-line / CI"
+  ],
+  "website": "https://auditseal.newideas.cc/"
+}
