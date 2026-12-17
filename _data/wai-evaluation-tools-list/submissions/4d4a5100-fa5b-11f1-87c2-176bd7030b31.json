@@ -1,0 +1,50 @@
+{
+  "a11yloc": "https://accessibleornot.com/accessibility-statement/",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "hello@accessibleornot.com",
+  "features": "Free online checker. Scans the home page and up to two page templates in a real browser with axe-core and IBM Equal Access, and lists each problem with its location, WCAG criterion and a suggested repair. A free account adds a weekly scan of up to 20 pages. The scanner is open source (MIT).",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    "tr"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Ahmet Can Tiryaki",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-07",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-17T20:49:07.088Z",
+  "submission_ref": "4d4a5100-fa5b-11f1-87c2-176bd7030b31",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "AccessibleOrNot",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://accessibleornot.com/"
+}
