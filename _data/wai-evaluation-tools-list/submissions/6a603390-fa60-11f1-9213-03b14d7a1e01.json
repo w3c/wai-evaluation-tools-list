@@ -1,0 +1,44 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "help@pdfaccessdesk.com",
+  "features": "Free online scan for public websites. Enter a site address and it reads up to 15 pages, lists the PDFs it links to, and opens up to 20 of them to flag files with no tags or image-only scans with no text layer. Quick triage for document-heavy sites, not a full audit: tagged files can still have issues it does not check.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Document"
+  ],
+  "provider": "Iterategy LLC (PDF Access Desk)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-15",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-17T21:25:43.369Z",
+  "submission_ref": "6a603390-fa60-11f1-9213-03b14d7a1e01",
+  "technology": [
+    "PDF"
+  ],
+  "title": "PDF Access Desk free PDF scan",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://pdfaccessdesk.com/"
+}
