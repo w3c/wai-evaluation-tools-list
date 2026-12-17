@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "hello@rulelark.com",
+  "features": "Online accessibility checker for online shops. Scans home, category, product and checkout pages with axe-core against WCAG 2.2 A/AA, explains each issue in plain language with fix steps, and generates an accessibility statement. Free scan; paid full reports and monitoring. English and German.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "de"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "RuleLark",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-26",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-17T08:51:13.585Z",
+  "submission_ref": "037b5a10-f9f7-11f1-8462-5d3821f0839e",
+  "title": "RuleLark",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://rulelark.com/en"
+}
