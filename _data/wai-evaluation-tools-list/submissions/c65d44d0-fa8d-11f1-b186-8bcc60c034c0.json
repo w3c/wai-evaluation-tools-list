@@ -1,0 +1,44 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "he2619522@gmail.com",
+  "features": "Free, zero-upload browser PDF accessibility pre-checker that parses raw PDF /StructTreeRoot, /MarkInfo, /Lang, /DisplayDocTitle, compressed /ObjStm streams, headings, bookmarks, and image alt-text flags locally in-browser for WCAG 2.1/2.2 and PDF/UA triage.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "br"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Past Light",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-18",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-18T02:50:25.053Z",
+  "submission_ref": "c65d44d0-fa8d-11f1-b186-8bcc60c034c0",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Past Light Zero-Upload PDF/UA & ADA Title II Browser Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://pastlight.dev/pdf-check.html"
+}
