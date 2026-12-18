@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Version 1.0 (released 2026-12-16). Also evaluates against PDF/UA structural accessibility markers and DOJ ADA Title II (28 CFR §35.201(a)) archive criteria. Purely an evaluation and remediation-scoping tool; does not modify web pages or PDF files.",
+  "contact": "support@prooflinesoftware.com",
+  "features": "Client-side browser PDF accessibility evaluation tool for municipalities, school districts, and universities. Evaluates PDFs in browser RAM for PDF/UA markers (/StructTreeRoot, /MarkInfo, /Lang, /Title, /AcroForm, image-only scans), maps to WCAG 2.1 AA & ADA Title II criteria, and generates printable risk & remediation-scoping reports.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Proofline Software",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-16",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-18T10:57:01.604Z",
+  "submission_ref": "c0dd6640-fad1-11f1-9314-8ba4bfd211c0",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Title2Triage",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://title2.prooflinesoftware.com"
+}
