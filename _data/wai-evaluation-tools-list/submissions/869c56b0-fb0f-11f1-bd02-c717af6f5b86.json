@@ -1,0 +1,65 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "browsers": [
+    "Chrome",
+    "Firefox"
+  ],
+  "comments": "",
+  "contact": "alexey@eaafixpack.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Automated Playwright and axe-core accessibility checker for European Accessibility Act (WCAG 2.2 AA and EN 301 549) compliance on e-commerce storefronts. Available as an open-source CLI and GitHub Action, browser extension, WordPress plugin, and online audit with HTML and SARIF reporting plus GDPR pre-consent tracker checks (https://eaafixpack.com/gdpr/).",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Source code"
+  ],
+  "provider": "EAA Fix Pack",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-18T18:19:12.667Z",
+  "submission_ref": "869c56b0-fb0f-11f1-bd02-c717af6f5b86",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "EAA Fix Pack & WCAG 2.2 CI Scanner",
+  "type": [
+    "Browser plugin",
+    "Online tool",
+    "Command-line / CI",
+    "CMS plugin"
+  ],
+  "website": "https://eaafixpack.com/"
+}
