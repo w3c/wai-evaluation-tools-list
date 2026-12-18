@@ -1,0 +1,55 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "support@plainlyplugins.com",
+  "features": "A free WordPress plugin that checks your pages for WCAG 2.2 problems with axe-core, right in the WordPress admin, and explains every fix in plain English. It shows which plugin, theme or content caused each problem and includes a hand-check list. Pro adds whole-site checks, PDF checks and client reports.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Document"
+  ],
+  "provider": "Plainly Plugins",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-09",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-18T10:00:43.643Z",
+  "submission_ref": "e3714da0-fac9-11f1-9257-4fc1f10d8085",
+  "technology": [
+    "HTML / XHTML",
+    "PDF"
+  ],
+  "title": "Plainly Accessible",
+  "type": [
+    "CMS plugin"
+  ],
+  "website": "https://plainlyplugins.com/accessible/"
+}
