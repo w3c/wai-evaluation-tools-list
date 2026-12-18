@@ -1,0 +1,55 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Creating an accessibility score",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "service@cerez.io",
+  "features": "Online WCAG 2.2 A/AA scanner. Crawls your website, ranks issues by severity, shows each issue on the page with fix guidance, gives a 0-100 accessibility health score, guides manual checks and exports PDF, XLSX and CSV reports. Turkish, English and German. Free plan: one monthly scan of 10 pages; paid plans scan more pages more often.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "tr",
+    "en",
+    "de"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "cerez.io",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-18T13:58:20.502Z",
+  "submission_ref": "15315850-faeb-11f1-a20d-bdbafc8dda20",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "cerez.io Accessibility Scanner",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://cerez.io/erisilebilirlik-overlay-vs-tarama"
+}
