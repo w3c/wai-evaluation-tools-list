@@ -1,0 +1,52 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "100% browser-local PDF/UA & ADA Title II pre-flight workspace (Pages 1-3 free forever; born-digital tagged PDFs only, no OCR, does not certify legal compliance).",
+  "contact": "support@readorderpdf.com",
+  "features": "Browser-local PDF reading-order X-Ray and Alt-Text pre-flight tool. Visually traces multi-column tag order over born-digital tagged PDFs (InDesign, Canva, Word, Affinity), flags column crossovers and filename alt text, exports Excel-safe Alt-Text worksheets, and generates a local Sign-Off PDF with zero bytes uploaded.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "LokaFoundry",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-11-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-18T16:45:30.185Z",
+  "submission_ref": "6f59ab90-fb02-11f1-878f-4f73ebae7e3a",
+  "technology": [
+    "PDF"
+  ],
+  "title": "ReadOrderPDF",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://readorderpdf.com"
+}
