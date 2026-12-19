@@ -1,0 +1,40 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Component"
+  ],
+  "comments": "The product evaluated is a user-supplied palette of foreground and background colors. For example, compare #767676 and #777777 against #FFFFFF at 4.5:1. The report shows 4.54:1 and 4.48:1 respectively. The release date is the first public publication date of the web tool.",
+  "contact": "imjenniferparker@gmail.com",
+  "features": "Compare every pair in a palette of up to 12 colors. The browser calculates contrast ratios and marks pairs that meet a selected threshold of 3:1, 4.5:1 or 7:1. Export a CSV matrix or a text report. The tool evaluates the colors you enter and does not scan a page or determine overall conformance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Other"
+  ],
+  "provider": "JustWebWorld",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-08-22",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-19T13:49:22.139Z",
+  "submission_ref": "feb792b0-fbb2-11f1-a8eb-c92422fd5f95",
+  "title": "Palette Contrast Matrix",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://justwebworld.com/tools/palette-contrast-matrix/"
+}
