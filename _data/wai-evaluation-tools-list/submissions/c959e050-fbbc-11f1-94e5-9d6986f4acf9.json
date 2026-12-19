@@ -1,0 +1,57 @@
+{
+  "a11yloc": "https://perceivly.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product"
+  ],
+  "comments": "Perceivly is an evaluation and monitoring tool only: it runs axe-core checks and reports results. It does not inject scripts, widgets or overlays into the evaluated site and does not change its content or code.",
+  "contact": "support@perceivly.com",
+  "features": "Perceivly scans websites with axe-core, on demand or on a schedule, and groups WCAG 2.2 issues by rule with the failing element and how to fix it. It tracks each issue from found to fixed, keeps a dated evidence log and exports PDF reports mapped to WCAG and EN 301 549. Free single-page checker. It never changes or overlays the site.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "de",
+    "fr",
+    "nl",
+    "es",
+    "it"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Perceivly",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-02",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-19T14:59:27.573Z",
+  "submission_ref": "c959e050-fbbc-11f1-94e5-9d6986f4acf9",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Perceivly",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://perceivly.com"
+}
