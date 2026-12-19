@@ -1,0 +1,47 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "support@soundpdf.com",
+  "features": "SoundPDF is a free web-based PDF accessibility evaluator validating documents against PDF/UA-1 (ISO 14289-1) using open-source veraPDF. Upload a PDF in any browser without local installation to inspect rule-level violations, structure categories, and download a PDF diagnostic report. Automated checks do not replace manual review.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en",
+    "zh-hans",
+    "de",
+    "fr",
+    "es"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "SoundPDF",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-19",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-19T11:43:34.773Z",
+  "submission_ref": "6c22ea50-fba1-11f1-9001-dfbb333ebf25",
+  "technology": [
+    "PDF"
+  ],
+  "title": "SoundPDF",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://soundpdf.com/"
+}
