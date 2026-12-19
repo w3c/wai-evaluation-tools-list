@@ -1,0 +1,42 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "puzzlegamelabs@gmail.com",
+  "features": "Review captions for prerecorded web video in your browser. Compare the audio level with SRT or WebVTT timing, replay gaps, and flag missing dialogue or important sounds. Check the whole video manually and export a CSV of your findings. Files stay on your device. This tool does not determine WCAG conformance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en",
+    "zh-hans"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Other"
+  ],
+  "provider": "HandoffFox",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-19",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-19T15:29:40.838Z",
+  "submission_ref": "02242860-fbc1-11f1-b8b8-9fea7b8e45ec",
+  "title": "HandoffFox Caption Coverage",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://handofffox.43-162-86-94.sslip.io/caption-coverage/"
+}
