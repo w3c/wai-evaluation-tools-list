@@ -1,0 +1,45 @@
+{
+  "a11yloc": "https://auffindr.de/barrierefreiheit/",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "kontakt@auffindr.de",
+  "features": "Free online checker for websites and online shops (interface in German). Tests a single page for 15 common accessibility barriers, e.g. alt texts, form labels, link and button names, heading order, landmarks, skip link, page language and zoom. Shows a score with explanations. Automated technical check, not a conformance statement.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "de"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Heß digital (Philip Heß)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-14",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-20T09:57:56.962Z",
+  "submission_ref": "d4eb7420-fc5b-11f1-b447-15c579c4d09c",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Auffindr Barrierefreiheits-Check",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://auffindr.de/barrierefreiheit-check/"
+}
