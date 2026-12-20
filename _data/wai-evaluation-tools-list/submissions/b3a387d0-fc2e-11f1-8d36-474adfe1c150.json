@@ -1,0 +1,42 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "chris@gearside.com",
+  "features": "Check whether text is readable on its background. Enter two colors to get the WCAG 2.2 contrast ratio with AA and AAA results for normal and large text, plus an APCA score. When a pair fails, it suggests the nearest lighter or darker shade of the same color that passes. Free, runs in the browser, no sign-up.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Gearside",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-14",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-20T04:34:53.773Z",
+  "submission_ref": "b3a387d0-fc2e-11f1-8d36-474adfe1c150",
+  "title": "Color Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://gearside.com/tools/color-contrast/"
+}
