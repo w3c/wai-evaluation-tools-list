@@ -1,0 +1,50 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "contact@accessikit.com",
+  "features": "Automated web accessibility pre-audit tool for European e-commerce sites and agencies. Runs 28 automated checks aligned with RGAA 4.1.2 and WCAG 2.2 AA in under 10 seconds, with CMS-specific code fixes and an accessibility statement generator. Covers 30-40% of criteria as a pre-audit alongside manual audits.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "fr"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "AccessiKit",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-20",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-20T21:26:25.261Z",
+  "submission_ref": "0295a9d0-fcbc-11f1-a13b-f17ea69dacc4",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "AccessiKit",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.accessikit.com"
+}
