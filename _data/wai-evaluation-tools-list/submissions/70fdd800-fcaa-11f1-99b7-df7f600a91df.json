@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "immanuel@konformia.at",
+  "features": "Free online accessibility check for a single web page. konformia loads the page in a real browser, runs WCAG 2.1 A and AA checks with axe-core, and lists every serious or critical issue with the affected elements, contrast values and step-by-step fixes. No sign-up needed. In English and German.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    "de"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "konformia",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-12",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-20T19:20:39.552Z",
+  "submission_ref": "70fdd800-fcaa-11f1-99b7-df7f600a91df",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "konformia Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://konformia.at/en/accessibility-checker"
+}
