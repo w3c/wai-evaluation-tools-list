@@ -1,0 +1,52 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "hello@doorwide.org",
+  "features": "Doorwide opens your key pages every night on desktop and phone, runs automated axe-core checks and emails you only new problems. A free full report without sign-up shows each problem on a screenshot of your page, with how to fix it. Automated checks find only some issues; manual testing is still needed.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Doorwide",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-12",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-20T15:57:25.802Z",
+  "submission_ref": "0cf340a0-fc8e-11f1-ba15-1b3f73a9c956",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Doorwide",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://doorwide.org/"
+}
