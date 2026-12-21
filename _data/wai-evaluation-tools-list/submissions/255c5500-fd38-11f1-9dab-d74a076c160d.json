@@ -1,0 +1,51 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "memberships@hummingbird-development.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Nectarwing runs automated accessibility checks on public web pages. It reports findings by page, compares scan results over time, and lets teams retest issues after a fix. It generates shareable reports. Automated results support, but do not replace, manual accessibility evaluation.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Hummingbird Development",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-21",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-21T12:15:01.200Z",
+  "submission_ref": "255c5500-fd38-11f1-9dab-d74a076c160d",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Nectarwing",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://nectarwing.hummingbird-development.com"
+}
