@@ -1,0 +1,47 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "We may have previously submitted Auditzo for inclusion but have not received confirmation. If an earlier submission exists, please treat this submission as an update rather than a duplicate entry. Auditzo's accessibility scanner was launched on 17 September 2026 and evaluates individual web pages against automatically testable WCAG 2.2 Level AA requirements.",
+  "contact": "shivam@auditzo.com",
+  "features": "Auditzo is an online web accessibility evaluation tool that scans individual web pages for automatically detectable accessibility issues against WCAG 2.2 Level AA. It provides accessibility scores, actionable findings, and remediation guidance. Automated results do not establish full WCAG conformance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Zestminds Technologies Private Limited",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-09-07",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-21T11:27:00.618Z",
+  "submission_ref": "706666a0-fd31-11f1-a8c1-a1f71d6fcdec",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Auditzo",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.auditzo.com"
+}
