@@ -1,0 +1,46 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "hello@mohitgoyal.in",
+  "features": "Paste HTML, JSX or Vue code and an AI model reviews it against WCAG 2.2: missing labels and alt text, heading order, keyboard and focus, misused ARIA and contrast risks. Issues are ranked by severity, linked to the success criterion and come with corrected code. Reviews pasted code only, not a full page. Free, no sign-up.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Source code"
+  ],
+  "provider": "Mohit Goyal",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-25",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-21T16:29:41.247Z",
+  "submission_ref": "b8fa78f0-fd5b-11f1-88d2-ddfe6f512a62",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://mohitgoyal.in/tools/accessibility-checker"
+}
