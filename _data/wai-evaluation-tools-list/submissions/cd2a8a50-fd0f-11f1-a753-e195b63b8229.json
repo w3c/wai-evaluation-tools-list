@@ -1,0 +1,42 @@
+{
+  "a11yloc": "https://www.webyes.com/accessibility-statement/",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "New tool from WebYes. We are also listed as \"WebYes\" (by Mozilor) and \"Accessibility Checker Chrome Extension\" (by WebYes). I've also emailed the list team today asking to update the extension entry.",
+  "contact": "malavika.b@mozilor.com",
+  "features": "Free online tool that checks a foreground and background color pair against WCAG AA and AAA for normal text, large text and graphics/UI (3:1). It shows the contrast ratio, a pass/fail result for each level and a live text preview. A color vision simulator shows how the colors look to people with color blindness.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Mobile application"
+  ],
+  "provider": "WebYes",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2025-10-10",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-21T07:26:13.365Z",
+  "submission_ref": "cd2a8a50-fd0f-11f1-a753-e195b63b8229",
+  "title": "Color Contrast Checker ",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.webyes.com/product/color-contrast-checker/"
+}
