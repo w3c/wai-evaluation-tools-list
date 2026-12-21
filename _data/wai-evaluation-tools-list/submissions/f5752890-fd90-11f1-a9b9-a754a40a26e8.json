@@ -1,0 +1,59 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "EverySlide is GPL-3.0-or-later open-source software. Its evaluation engine supports presentation authors in identifying accessibility issues and provides a guided review and remediation workflow. Automated results do not establish full WCAG conformance; human review remains necessary.\r\n\r\nSource code: https://github.com/Chris210/OpenUXTools",
+  "contact": "778tcbfs2@relay.firefox.com",
+  "desktop": [
+    "MacOS"
+  ],
+  "features": "EverySlide is a free, open-source macOS application that evaluates PowerPoint presentations against 13 selected WCAG 2.2 criteria. It identifies accessibility issues, generates reports, flags findings requiring human review and offers supported fixes. Presentations are processed locally without cloud uploads.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en",
+    "zh-hans",
+    "zh-hant",
+    "de",
+    "es",
+    "ar",
+    "hr",
+    "nl"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Open UX Tools",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-18",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-21T22:50:46.041Z",
+  "submission_ref": "f5752890-fd90-11f1-a9b9-a754a40a26e8",
+  "technology": [
+    "PDF",
+    "Microsoft Office documents",
+    "Open Document Format (ODF)"
+  ],
+  "title": "EverySlide - Free Presentation Accessibility Checker for Mac",
+  "type": [
+    "Desktop application"
+  ],
+  "website": "https://everyslide.co.uk"
+}
