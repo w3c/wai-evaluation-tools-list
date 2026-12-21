@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Freemium: single-page check is free; paid annual subscription EUR 99/year adds monthly re-scans and full accessibility statement export. Standards relate to EN 301 549 as referenced by the European Accessibility Act. Contact: Normzen Team.",
+  "contact": "contato@vidar.digital",
+  "features": "Automated EAA readiness check for public pages of EU online shops. Checks HTML for WCAG 2.1 AA basics: language, zoom, alt text, headings, labels, link names, landmarks, contrast, statement link. Returns a score, fix list, micro-enterprise exemption check and draft statement. Free single-page check; paid plan. Not a legal certificate.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Normzen / Vidar Digital",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-21T17:11:39.445Z",
+  "submission_ref": "95f0fe50-fd61-11f1-92e9-d9da1047d1b8",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "EAACheckKit",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://normzen.com/eaa"
+}
