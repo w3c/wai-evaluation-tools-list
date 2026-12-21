@@ -1,0 +1,54 @@
+{
+  "a11yloc": "https://wcag21audit.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "WCAG21Audit (https://wcag21audit.com) is operated by WCAG21Audit in Boca Raton, Florida, USA. Methodology and operator details: https://wcag21audit.com/methodology\r\n\r\nEngine: Playwright with headless Chromium, Deque axe-core 4.14.1 (runOnly tags wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa, wcag2aaa, section508, EN-301-549), plus custom scripted checks for viewport zoom lock, 320px reflow, filename-like alt text, and caption tracks / transcript links. If the headless browser cannot complete a scan, the report labels the server-side HTML analyzer fallback.\r\n\r\nGuidelines: The automated readiness score is based on WCAG 2.1 Level A and AA. Reports also list WCAG 2.2 AA and Level AAA findings, and map findings to ADA, Section 508, the European Accessibility Act, and EN 301 549. Automated checks do not cover every WCAG criterion; reports include a manual verification checklist, and results are not a legal or WCAG conformance certification.\r\n\r\nScope: Publicly reachable HTML pages only. Password-protected pages and PDF documents are not scanned. The free summary scan covers up to 10 pages.\r\n\r\nPricing: Free summary scan (up to 10 pages); one-time Full Audit Report for $9.99 (up to 100 pages); Monitor + Seal subscription from $19/month; Monitor + Seal + Accessibility Icon subscription at $29/month; Agency 5-site packs from $79/month. The optional Accessibility Icon is a visitor preference control; it does not change site code.",
+  "contact": "support@wcag21audit.com",
+  "features": "Online website accessibility scanner. Renders public pages in headless Chromium via Playwright and runs Deque axe-core 4.14.1 plus custom checks for zoom lock, 320px reflow, filename-like alt text, and captions/transcripts. Reports WCAG 2.1 and 2.2 findings with selectors, evidence and code fixes, a readiness score, and a manual checklist.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "WCAG21Audit",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-19",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-21T03:06:22.609Z",
+  "submission_ref": "8059f810-fceb-11f1-953e-7b230be88304",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "WCAG21Audit",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://wcag21audit.com"
+}
