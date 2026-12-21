@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "hello@harborcivic.com",
+  "features": "Check one public PDF in your browser for a title, language, structure tags, extractable text, headings, figure descriptions and table header tags. Try a sample or download findings. Files stay in the browser. The checker highlights items to review and cannot establish conformance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Boots & Roo LLC (Harbor Civic)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-19",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-21T19:16:24.129Z",
+  "submission_ref": "03292310-fd73-11f1-be49-f97dbbad671a",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Harbor Civic Free PDF Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.harborcivic.com/check"
+}
