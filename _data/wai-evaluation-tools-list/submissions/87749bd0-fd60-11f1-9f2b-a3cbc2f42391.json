@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "Standards supported: PDF/UA-1 (ISO 14289-1) via veraPDF, mapped to WCAG 2.1 Level AA PDF checks. Scope is a site-wide crawl of hosted PDFs on public-sector websites. Pricing: free 15-PDF scan; full audits $99 or $199 one-time; monitoring $79/month. Contact: Duncan Lo.",
+  "contact": "loyunhao@mail.grokbot.com",
+  "features": "CivicPDFAudit crawls a US public-sector website (school district, city, county, library), finds hosted PDFs, and validates them against PDF/UA-1 (ISO 14289-1) with the deterministic open-source veraPDF engine, covering WCAG 2.1 Level AA PDF checks. Reports in CSV, JSON, HTML plus an Executive Risk Brief. Free 15-PDF scan.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Document"
+  ],
+  "provider": "CivicPDFAudit",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-21T17:04:05.645Z",
+  "submission_ref": "87749bd0-fd60-11f1-9f2b-a3cbc2f42391",
+  "technology": [
+    "PDF"
+  ],
+  "title": "CivicPDFAudit",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://civicpdfaudit.com"
+}
