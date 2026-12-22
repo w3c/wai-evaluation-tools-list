@@ -1,0 +1,51 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "browsers": [
+    "Chrome",
+    "Edge",
+    "Firefox"
+  ],
+  "comments": "Submitted by the maker, Kelvarion Works. The free plan includes every check and PDF export. The paid plan adds the user's own branding on the report. Checks are automated only. The tool states that a clean report does not certify WCAG conformance. AI tools assisted in building it.",
+  "contact": "kelvariondev@gmail.com",
+  "features": "Browser extension that checks the page you are viewing for common accessibility and SEO problems: image alt text, text contrast, form labels, button and link names, page language, headings and landmarks. Marks each issue on a screenshot, explains the fix and exports a PDF. Automated checks only, not a conformance audit.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Kelvarion Works",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-14",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-14T08:03:48.229Z",
+  "submission_ref": "e4473b50-f794-11f1-b94b-636b0469bc9b",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Client Audit: SEO & Accessibility Checker",
+  "type": [
+    "Browser plugin"
+  ],
+  "website": "https://kelvarionworks.com/client-audit/"
+}
