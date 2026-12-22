@@ -1,0 +1,59 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "$29 one-time licence. Free edition covers one client with a watermark. Licence check and the optional Google PageSpeed test are the only online calls. Support: yuktixlabs@gmail.com.\"",
+  "contact": "yuktixlabs@gmail.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Chrome extension that checks a web page against WCAG 2.2 and shows each accessibility issue with the affected element and a screenshot. Also covers SEO, speed and security, and produces white-label PDF and before/after reports for client work. Scans run in the browser; nothing about the scanned site is sent anywhere.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Yuktix Labs",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-15",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-22T11:42:10.517Z",
+  "submission_ref": "b927b850-fdfc-11f1-827d-379c118d8814",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Kerbwise: Website Audit, SEO Checker & White-Label Reports",
+  "type": [
+    "Browser plugin"
+  ],
+  "website": "https://chromewebstore.google.com/detail/apgmkkhnppbkphghnohhmjcjdhdmkknb?utm_source=item-share-cb"
+}
