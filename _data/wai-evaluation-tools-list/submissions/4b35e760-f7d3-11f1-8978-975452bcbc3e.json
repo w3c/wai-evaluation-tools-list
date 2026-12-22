@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "This is a pre-check, not a full conformance test: it reports the structural checks a tool can make automatically and lists what still needs a human review (reading order, alt text quality, table meaning). Files are processed locally in the browser; nothing is uploaded. Scope: it evaluates a whole PDF document at a time.",
+  "contact": "support@flowdocs.dev",
+  "features": "Free online PDF accessibility pre-check. Choose a PDF and the page reads it in your browser (it is never uploaded) and reports whether it is tagged, has a document language and title, contains real text or only scanned images, and whether form fields, bookmarks and tab order are set, with how to fix each problem.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "FlowDocs",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-11",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-14T15:30:29.718Z",
+  "submission_ref": "4b35e760-f7d3-11f1-8978-975452bcbc3e",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Accessible PDF Help: PDF accessibility pre-check",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://pdf.flowdocs.dev/"
+}
