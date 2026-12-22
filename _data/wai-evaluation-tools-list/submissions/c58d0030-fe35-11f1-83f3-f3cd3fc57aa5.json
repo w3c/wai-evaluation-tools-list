@@ -1,0 +1,47 @@
+{
+  "a11yloc": "https://kannomakaufen.de/barrierefreiheit.html",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "hallo@kannomakaufen.de",
+  "features": "Free online test for online shops, made for Shopify. Enter a shop address: it reads the HTML of the homepage and one product page and reports zoom limits, missing page language, unnamed buttons and links, unlabelled form fields, missing alt attributes and untitled frames, in plain German. Covers only part of WCAG. No sign-up.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "de"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Freiklick",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-22",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-22T18:30:32.627Z",
+  "submission_ref": "c58d0030-fe35-11f1-83f3-f3cd3fc57aa5",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Freiklick Shop-Schnelltest",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://kannomakaufen.de/shop-test.html"
+}
