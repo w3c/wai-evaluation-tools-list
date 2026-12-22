@@ -1,0 +1,64 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Displaying information within web pages",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "browsers": [
+    "Chrome",
+    "Safari",
+    "Edge",
+    "Firefox",
+    "Opera",
+    "Other"
+  ],
+  "comments": "",
+  "contact": "avirup.sarkar@astiva.ai",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux",
+    "Other"
+  ],
+  "features": "Astiva AI shows B2B teams who ChatGPT, Gemini, Perplexity, and other LLMs recommend instead of them, and why. Startups, agencies and enterprise brands use it to find the gaps behind a rival's lead and close them. It's software to track brand mentions in AI responses that also tells you what to do next. Start on the free plan, no credit card needed.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "Limited free functionality",
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Astiva AI",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2025-11-25",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-22T08:36:19.240Z",
+  "submission_ref": "c279e280-fde2-11f1-952b-7fc065d7d8e1",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Astiva AI",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://astiva.ai/"
+}
