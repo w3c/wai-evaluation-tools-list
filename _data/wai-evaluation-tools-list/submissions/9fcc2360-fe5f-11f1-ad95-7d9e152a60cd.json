@@ -1,0 +1,59 @@
+{
+  "a11yloc": "https://rgaa.dev/accessibilite",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Component",
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Restricted or password protected pages"
+  ],
+  "browsers": [
+    "Chrome",
+    "Firefox"
+  ],
+  "comments": "RGAA and RAWeb are not in the list of standards, so the WCAG versions they build on are selected: WCAG 2.1 for RGAA 4.1.2 (France) and RAWeb 1.1 (Luxembourg), WCAG 2.2 for RGAA 5 (France, beta support). RGAA 5 and RAWeb audits are created in the web app. The extension is free and proprietary. Without an account it audits one page per site; a free account removes that limit. An English version is in progress.",
+  "contact": "contact@rgaa.dev",
+  "features": "Browser extension and web app for auditing websites against RGAA 4.1.2 (France), RGAA 5 beta and RAWeb 1.1 (Luxembourg). Runs automated checks where a machine can decide, asks step-by-step questions for the rest, and attaches a screenshot to each issue. Produces reports and compares audits over time.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "fr"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "RGAA Lab",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-09-15",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-22T23:30:08.150Z",
+  "submission_ref": "9fcc2360-fe5f-11f1-ad95-7d9e152a60cd",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "RGAA Lab",
+  "type": [
+    "Browser plugin",
+    "Online tool"
+  ],
+  "website": "https://rgaa.dev/"
+}
