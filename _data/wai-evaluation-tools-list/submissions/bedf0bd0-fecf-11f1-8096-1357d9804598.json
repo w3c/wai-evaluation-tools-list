@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "support@selectpdf.com",
+  "features": "SelectPdf PDF Accessibility Checker is a free online tool for checking PDF accessibility. It runs 32 accessibility rules and machine-checkable PDF/UA requirements, identifies issues by page or tag, and exports a JSON report. Files are processed locally in the browser. Some issues still require human review.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "SelectPdf",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-23T12:52:43.917Z",
+  "submission_ref": "bedf0bd0-fecf-11f1-8096-1357d9804598",
+  "technology": [
+    "PDF"
+  ],
+  "title": "SelectPdf PDF Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://selectpdf.com/pdf-tools/pdf-accessibility-checker/"
+}
