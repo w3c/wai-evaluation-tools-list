@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "Separate from the SelectPdf PDF Accessibility Checker (submitted separately): this tool validates a PDF against the PDF/UA-1 or PDF/UA-2 ISO standard; the Checker gives a rule-by-rule accessibility overview in the browser.",
+  "contact": "support@selectpdf.com",
+  "features": "SelectPdf PDF/UA Validator is a free online tool that checks PDF documents against PDF/UA-1 or PDF/UA-2 using veraPDF validation profiles. It reports failed rules, standard clauses, counts and affected pages, with downloadable JSON results. Files are processed on a server and deleted after 15 minutes.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "SelectPdf",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-23T12:58:41.885Z",
+  "submission_ref": "943ca0d0-fed0-11f1-94cd-77e4b24b1adf",
+  "technology": [
+    "PDF"
+  ],
+  "title": "SelectPdf PDF/UA Validator",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://selectpdf.com/pdf-tools/pdfua-validator/"
+}
