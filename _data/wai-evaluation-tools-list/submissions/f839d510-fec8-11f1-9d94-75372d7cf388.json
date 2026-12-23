@@ -1,0 +1,53 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Contact: PDFUAFix Support (support@pdfuafix.com). Evaluates ISO 14289-1 (PDF/UA-1) and Matterhorn Protocol machine-checkable rules via open-source veraPDF 1.28.2. Strictly non-AI with memory-only processing; manual screen-reader and alt-text review remain required for full WCAG/ADA compliance.",
+  "contact": "zfuqing66@gmail.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Non-AI browser PDF/UA-1 (ISO 14289-1) validator and last-mile mechanical fixer for tagged Word and InDesign PDFs. Runs free, unlimited, no-login veraPDF 1.28.2 checks on macOS, Windows, and Linux with a free 2-page repaired sample. Files are processed in memory and deleted on download or after 30 minutes.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    "on",
+    "Free unlimited browser veraPDF 1.28.2 checks and 2-page fixed sample; optional one-time page packs from $4.99."
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "PDFUAFix",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-22",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-23T12:04:13.665Z",
+  "submission_ref": "f839d510-fec8-11f1-9d94-75372d7cf388",
+  "technology": [
+    "PDF"
+  ],
+  "title": "PDFUAFix",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://pdfuafix.com"
+}
