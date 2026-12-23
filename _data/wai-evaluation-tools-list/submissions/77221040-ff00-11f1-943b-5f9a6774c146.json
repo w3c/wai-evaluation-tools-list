@@ -1,0 +1,41 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Submission relates to the public free online demo (current demo verified available 22 December 2026). The planned offline agency edition is not yet available for purchase. The tool records and reports findings from manual evaluations; it is not a scanner or conformance assessment.",
+  "contact": "releaseproof-support@deskgi.com",
+  "features": "A free browser-based handoff tool for manual website accessibility testing. Record page URLs, expected and observed behavior, owners and retest status, then download an HTML findings report. Findings stay in the browser when storage is available. It does not scan websites, evaluate conformance automatically or certify compliance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Release Proof",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-22",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-23T18:41:28.900Z",
+  "submission_ref": "77221040-ff00-11f1-943b-5f9a6774c146",
+  "title": "Release Proof",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://releaseproof.deskgi.com/"
+}
