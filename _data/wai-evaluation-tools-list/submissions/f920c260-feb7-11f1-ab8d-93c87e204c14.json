@@ -1,0 +1,46 @@
+{
+  "a11yloc": "https://webtoall.org/acessibilidade",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Note: WebToAll also offers an optional separate visitor widget, which is intentionally excluded from this submission per the W3C evaluation tools criteria. This submission covers only the WebToAll Scanner.",
+  "contact": "hi@webtoall.org",
+  "features": "WebToAll Scanner is an automated web accessibility evaluation tool that runs in a real browser to detect issues such as color contrast, keyboard focus, image alt text and common structural barriers. It groups repeated issues across pages so each fix is listed once with severity labels and remediation guidance, with no compliance score.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "pt"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "WebToAll (Tópicos de Sugestões, Lda.)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-23T10:02:33.734Z",
+  "submission_ref": "f920c260-feb7-11f1-ab8d-93c87e204c14",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "WebToAll Scanner",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://webtoall.org/solucoes/scanner"
+}
