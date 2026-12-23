@@ -1,0 +1,51 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Free tier needs no account. Paid: full report 49 EUR one-time per URL, weekly monitoring 19 EUR per month per site. Pages blocked by bot challenges are reported as errors, never as results.",
+  "contact": "ventes@m.coldwa.st",
+  "features": "Online automated WCAG 2.2 check of one web page, run with axe-core in a real headless Chrome. Free scan without account: rules failed, severity and number of elements. Paid report adds failing selectors, HTML snippets and fix guidance per element. Optional weekly rescan with dated history. Covers part of WCAG only, not legal advice.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Site Access Check",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-07",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-07T12:43:28.238Z",
+  "submission_ref": "cd0d28e0-f23b-11f1-a06e-6150ea4ce4d4",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Site Access Check (a11y scan)",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://siteaccesscheck.com/en"
+}
