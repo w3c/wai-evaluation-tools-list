@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "A free online checker plus a pay-per-use API for bulk/automated single-page checks (available via Apify).",
+  "contact": "support@signalforgeapps.com",
+  "features": "Free web accessibility checker and pay-per-use API that audits live URLs for common WCAG 2.1 and 2.2 (Level A and AA) issues, returning structured findings and prioritized fixes for developers and web agencies.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "on",
+    "Free online tool; pay-per-use API"
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "SignalForge",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-20",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-23T14:22:55.295Z",
+  "submission_ref": "584dccf0-fedc-11f1-a1cb-6b06d6285bc0",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "SignalForge WCAG & ADA Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://signalforgeapps.com/tools/accessibility-checker/"
+}
