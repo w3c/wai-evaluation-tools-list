@@ -1,0 +1,60 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Restricted or password protected pages"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "The product page is in Korean. English resources:\r\nChrome Web Store: https://chromewebstore.google.com/detail/oecajmmfdhamapaodhfoklpamdlhikfj\r\nEnglish manual: https://digitalaccesslab.org/tools/s-wax/manual/en/\r\nPrivacy policy: https://digitalaccesslab.org/tools/s-wax/manual/en/privacy\r\nWe develop this tool. It can also group results by KWCAG 2.2, the Korean web accessibility guidelines, for reference.",
+  "contact": "contact@digitalaccesslab.org",
+  "desktop": [
+    "Windows",
+    "MacOS"
+  ],
+  "features": "Chrome side panel extension that checks the current page against WCAG 2.2 A and AA. Combines axe-core with its own checks, groups issues by success criterion, guides manual testing with questions, and exports HTML, Markdown, XLSX and EARL reports. Korean and English. No AI. Results stay in the browser.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en",
+    "ko"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Digital Access Lab",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-22",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-23T10:19:34.905Z",
+  "submission_ref": "59cb1690-feba-11f1-a869-e7ba93c71fd0",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "S-WAX 4.0 Accessibility Checker",
+  "type": [
+    "Browser plugin"
+  ],
+  "website": "https://digitalaccesslab.org/tools/s-wax/"
+}
