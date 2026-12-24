@@ -1,0 +1,47 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Powered by axe-core 4.14.1. Free scan of a single public web page; paid remediation reports are optional.",
+  "contact": "nolo@mail.grokbot.com",
+  "features": "Free online axe-core scanner for Shopify storefronts. Lists WCAG 2.1 A/AA issues with the affected element and a fix snippet. Paid Full Fix Report maps issues to theme files; paid Code Fix applies changes on an unpublished duplicate theme with a dated before-and-after scan.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "ThemeFixed",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-24T02:04:13.253Z",
+  "submission_ref": "50b8a750-ff3e-11f1-a8c8-43dc3658b2b6",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "ThemeFixed",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://themefixed.com"
+}
