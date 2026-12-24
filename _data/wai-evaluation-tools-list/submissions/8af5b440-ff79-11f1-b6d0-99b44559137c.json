@@ -1,0 +1,50 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "comments": "Feature details: https://speedcrawlsecurity.com/en/functies/ . Free account with 1,500 credits to start; paid plans from EUR 12/month (billed yearly). Also available in Dutch.",
+  "contact": "gerry@bibliotrek.be",
+  "features": "Online audit of websites and web shops for accessibility (WCAG / European Accessibility Act), together with GDPR/cookie and SEO checks. Crawls a sample of pages or a whole site, reports each issue with the affected page and advice, and works via the web app, a REST API or inside ChatGPT and Claude (MCP). EU-hosted.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Bibliotrek BV (Belgium)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-16",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-24T09:08:11.268Z",
+  "submission_ref": "8af5b440-ff79-11f1-b6d0-99b44559137c",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "SpeedCrawl Security",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://speedcrawlsecurity.com/en/"
+}
