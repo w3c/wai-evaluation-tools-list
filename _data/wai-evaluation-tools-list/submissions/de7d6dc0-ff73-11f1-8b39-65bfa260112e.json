@@ -1,0 +1,45 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "hello@in.everyshopper.co.uk",
+  "features": "EveryShopper checks the HTML of a public store page for issues such as missing image descriptions and unnamed controls. The free report shows page evidence and suggested repairs. Optional weekly monitoring tracks changes on selected pages. Interactive shopping and checkout still need manual testing.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "EveryShopper",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-24",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-24T08:27:34.428Z",
+  "submission_ref": "de7d6dc0-ff73-11f1-8b39-65bfa260112e",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "EveryShopper",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://everyshopper.co.uk/"
+}
