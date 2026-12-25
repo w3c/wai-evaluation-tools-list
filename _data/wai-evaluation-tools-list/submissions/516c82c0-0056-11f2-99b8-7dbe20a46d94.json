@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "fifth.log-1i@icloud.com",
+  "features": "Checks a PDF for missing tags, headings, table headings, picture descriptions, form box names, title and language. It also works out the colour contrast of the words and shows each fault on the page. You can save a report. Files aren't uploaded. It doesn't cover every PDF/UA rule.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "DropAndFit",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-25",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-25T11:28:33.516Z",
+  "submission_ref": "516c82c0-0056-11f2-99b8-7dbe20a46d94",
+  "technology": [
+    "PDF"
+  ],
+  "title": "PageFit PDF accessibility checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://pagefit.dropandfit.com/check-pdf-accessibility/"
+}
