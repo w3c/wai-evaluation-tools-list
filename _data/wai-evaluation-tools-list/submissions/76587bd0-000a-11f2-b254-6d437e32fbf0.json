@@ -1,0 +1,62 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Free evaluation works without an account (includes a 1-click sample PDF button in the hero), and the open-source CLI is available at https://www.npmjs.com/package/title2audit.",
+  "contact": "title2audit.hq@gmail.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "100% browser-local WCAG 2.1 AA and Matterhorn PDF/UA-1 & PDF/UA-2 evaluator. Audits websites for HTML rules and linked PDFs, inspects PDFs locally across 66 checkpoints without uploads, evaluates DOCX/PPTX/XLSX files, and includes a Twin-Render contrast evaluator and color-vision simulator. Available as web app, WP plugin, and CLI.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Document"
+  ],
+  "provider": "Title2Audit",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-12-15",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-25T02:25:33.709Z",
+  "submission_ref": "76587bd0-000a-11f2-b254-6d437e32fbf0",
+  "technology": [
+    "HTML / XHTML",
+    "PDF",
+    "Microsoft Office documents"
+  ],
+  "title": "Title2Audit",
+  "type": [
+    "Online tool",
+    "Command-line / CI",
+    "CMS plugin"
+  ],
+  "website": "https://title2audit.com"
+}
