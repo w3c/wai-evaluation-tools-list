@@ -1,0 +1,53 @@
+{
+  "a11yloc": "https://github.com/webwrightlabs/webwright-audit#accessibility-of-the-html-report",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Webwright Audit is an MIT licensed tool (v1.0.1, Node 20 or newer, no dependencies) that runs from the command line, as a JavaScript library, or as a GitHub Action that can fail a pull request when the accessibility score drops below a set budget. It also checks speed, security and search basics, but we have described only its accessibility checks here. It reads the HTML and headers a server returns and does not run JavaScript, so it covers a limited set of WCAG criteria (1.1.1, 1.3.1, 1.4.4, 2.4.1, 2.4.4, 3.1.1, 4.1.2), and every report ends with the checks that need a person (keyboard use, reflow, screen reader flow). Each check has a failing and a passing test in the repository. Thank you for reviewing it.",
+  "contact": "hello@webwrightlabs.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Free, open source command line tool, JavaScript library and GitHub Action that checks one web page in about 10 seconds. Accessibility checks map to WCAG 1.1.1, 1.3.1, 1.4.4, 2.4.1, 2.4.4, 3.1.1 and 4.1.2, each with a plain fix, and every report lists the checks that need a person.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Webwright Labs",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-22",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-25T01:37:44.646Z",
+  "submission_ref": "c8403660-0003-11f2-92be-11b3edec6f90",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Webwright Audit",
+  "type": [
+    "Command-line / CI"
+  ],
+  "website": "https://github.com/webwrightlabs/webwright-audit"
+}
