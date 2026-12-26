@@ -1,0 +1,37 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "info@irandesigner.com",
+  "features": "IranDesigner Color Palette is a free Persian-language palette generator with a built-in readability check. Select a base color or a preset to preview a web card, see the contrast ratio between a button and its text and an AA indicator, and copy the palette as HEX values or CSS variables.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "fa"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "IranDesigner",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-07-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-26T21:08:05.197Z",
+  "submission_ref": "715fb7d0-0170-11f2-9fbb-35dedbe110ac",
+  "title": "IranDesigner Color Palette",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://irandesigner.com/colors/"
+}
