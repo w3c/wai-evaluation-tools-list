@@ -1,0 +1,41 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "contact@toolscoaster.com",
+  "features": "Calculates the contrast ratio between a text color and a background color. Shows pass or fail at AA and AAA for normal text, large text and user interface components, with a live sample. Accepts HEX, rgb(), hsl() and named colors. For a failing pair, it suggests the nearest text color that passes.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Tools Coaster",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-03-02",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-26T06:16:35.352Z",
+  "submission_ref": "e6f11980-00f3-11f2-a897-4fac28970a9c",
+  "title": "Tools Coaster Color Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://toolscoaster.com/tools/color/contrast-checker"
+}
