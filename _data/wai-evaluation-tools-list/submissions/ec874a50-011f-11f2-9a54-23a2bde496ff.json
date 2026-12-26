@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "AuditBloc runs automated WCAG 2.1/2.2 evaluations in a headless Chromium browser (Playwright + axe-core) to capture client-rendered DOM issues without requiring signup. It also includes a free WCAG Color Contrast Studio, an Accessibility Statement Generator, shareable web/PDF reports, and GitHub Actions / REST API CI/CD integration.",
+  "contact": "hello@taylancetech.com",
+  "features": "AuditBloc is a free online accessibility and compliance scanner powered by Playwright and axe-core. It audits rendered web pages against WCAG 2.1 and 2.2 (plus GDPR and EU AI Act checks), offering actionable fix guidance, shareable web/PDF reports, a color contrast checker, a statement generator, and CI/CD integration.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Taylance Tech",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-09-13",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-26T11:31:42.581Z",
+  "submission_ref": "ec874a50-011f-11f2-9a54-23a2bde496ff",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "AuditBloc",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://auditbloc.taylancetech.com/"
+}
