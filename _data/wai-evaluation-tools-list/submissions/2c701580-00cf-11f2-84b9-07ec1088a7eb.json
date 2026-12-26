@@ -1,0 +1,42 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "support@atesensoftware.com",
+  "features": "Tagscope checks a folder of PDFs in the browser for problems automated checks can find, without uploading the files. It marks candidates for the US Title II exceptions and lists what to fix first. Free sample; paid licence 990 USD per year.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en",
+    ""
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Atesen Software",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-30",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-26T01:53:40.568Z",
+  "submission_ref": "2c701580-00cf-11f2-84b9-07ec1088a7eb",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Tagscope",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://tagscope.atesensoftware.com"
+}
