@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "venturemedia.ops@proton.me",
+  "features": "Free instant WCAG scan of one public web page. Reports automated issues such as low-contrast text so site owners can decide what to fix. Automated checks find only part of WCAG. Free tier: instant WCAG scan of one public page. Targets WCAG 2.1/2.2 Level AA. Not legal advice; no guarantee of immunity from accessibility complaints or lawsuits.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Evenrung Studio",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-18",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-26T23:41:33.697Z",
+  "submission_ref": "e2114f10-0185-11f2-a037-671f37b2e8f8",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Evenrung Studio",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://evenrung.apps.grok.bot/?utm_source=dir_software&utm_campaign=w1_evenrung_dir_software"
+}
