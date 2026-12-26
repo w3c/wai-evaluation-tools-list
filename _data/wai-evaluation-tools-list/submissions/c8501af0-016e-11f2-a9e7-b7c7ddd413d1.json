@@ -1,0 +1,50 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Also available as a WordPress plugin (wordpress.org/plugins/jralo-for-woocommerce) and a Shopify app (apps.shopify.com/jralo). The free check requires no sign-up.",
+  "contact": "support@jralo.com",
+  "features": "Jralo is a free online tool that audits websites against WCAG 2.2 Level A/AA and reports issues in plain English, with severity levels and suggested fixes. No sign-up needed for the free check: one site, homepage plus up to five linked pages, three checks a day. Paid plans add monitoring and a timestamped evidence log.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Misimi Corp",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-19",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-26T20:56:12.063Z",
+  "submission_ref": "c8501af0-016e-11f2-a9e7-b7c7ddd413d1",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Jralo",
+  "type": [
+    "Online tool",
+    "CMS plugin"
+  ],
+  "website": "https://jralo.com"
+}
