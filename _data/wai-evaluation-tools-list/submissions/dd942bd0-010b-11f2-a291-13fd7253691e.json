@@ -1,0 +1,51 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product"
+  ],
+  "comments": "Paste a URL for a free accessibility scan, no sign-up needed. UsableFix checks the page with axe-core against WCAG 2.2 A and AA rules that can be tested automatically, then turns the results into a plain-English fix list grouped by content editor, designer or developer, with copy-ready code. Share the report by link. Paid plans add whole-site scans, scheduled monitoring, score history and email alerts, and agencies can send branded reports. Not an overlay, and not a compliance certification.\r\n\r\nFeatures: automatic checks with the axe-core engine, plain-English explanations, issues grouped by who fixes them (content editor, designer, developer), copy-ready code fixes, shareable reports, scheduled monitoring on paid plans, and a colour contrast checker plus alt text checker.",
+  "contact": "danrobinson69-w3fcmx+usablefix@mail.grokbot.com",
+  "features": "UsableFix scans any public website for accessibility issues with the open-source axe-core engine and explains each one in plain English: what's wrong, who it affects, who should fix it, and copy-ready code. Free scan, no sign-up. Paid plans monitor your site over time.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Time-limited trial",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "UsableFix",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-26T09:08:07.565Z",
+  "submission_ref": "dd942bd0-010b-11f2-a291-13fd7253691e",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "UsableFix",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://usablefix.apps.grok.bot"
+}
