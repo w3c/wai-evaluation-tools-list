@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "support@plainlyplugins.com",
+  "features": "A free WordPress plugin that checks one page at a time for accessibility problems, inside the WordPress dashboard. It explains each problem in plain English, shows how to fix it, and says whether the theme, a plugin or the page content caused it. It also has a short checklist for checks by hand. Nothing is sent to an outside service.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Plainly Plugins",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-13",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-26T16:11:10.189Z",
+  "submission_ref": "f6cd39d0-0146-11f2-bc35-4168c0860d66",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Plainly Accessible",
+  "type": [
+    "CMS plugin"
+  ],
+  "website": "https://plainlyplugins.com/accessible/"
+}
