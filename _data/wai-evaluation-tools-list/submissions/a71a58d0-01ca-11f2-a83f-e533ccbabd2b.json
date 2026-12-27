@@ -1,0 +1,48 @@
+{
+  "a11yloc": "https://tagscope.atesensoftware.com/accessibility/",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Submitted by the vendor. The main purpose is evaluation. Tagscope can also set a missing title or language in eligible PDFs. It checks PDFs; Office files are listed, not checked.",
+  "contact": "support@atesensoftware.com",
+  "features": "Checks a folder or ZIP of PDFs in your browser against WCAG 2.1 AA: missing tags, scanned pages without text, missing title or language, unlabeled form fields. Lists files by priority, marks possible ADA Title II exceptions and exports an Excel inventory. Files stay on your computer. Alt text quality, reading order and contrast need human review.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "on",
+    "12-month license, one payment, no auto-renewal"
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Atesen Software",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-30",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-27T07:53:50.045Z",
+  "submission_ref": "a71a58d0-01ca-11f2-a83f-e533ccbabd2b",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Tagscope",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://tagscope.atesensoftware.com/"
+}
