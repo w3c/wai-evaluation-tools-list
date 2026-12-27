@@ -1,0 +1,48 @@
+{
+  "a11yloc": "https://smitvi.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "support@smitvi.com",
+  "features": "Smitvi scans one public web page at a time. It lists the accessibility problems found, who each one affects, how to fix it, and a score out of 100. Full scans use Lighthouse, which is built on axe-core. AI can suggest corrected code for you to check. An automated scan can't find every problem or prove conformance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Smitvi",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-24",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-27T06:41:04.079Z",
+  "submission_ref": "7cc8cdf0-01c0-11f2-86c2-81ca6fc7f19d",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Smitvi",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://smitvi.com"
+}
