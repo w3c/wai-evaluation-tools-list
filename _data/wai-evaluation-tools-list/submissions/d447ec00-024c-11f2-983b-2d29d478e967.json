@@ -1,0 +1,42 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "The evaluator supplies the colours and determines whether a criterion applies. The checker does not crawl pages or certify site conformance. To reproduce a threshold check, use white as the background. #767676 passes normal-text AA at 4.54:1 and #777777 fails at 4.48:1.",
+  "contact": "hello@unfck.site",
+  "features": "Enter a foreground and an opaque background colour to check their contrast ratio. The tool compares a single pair with WCAG 2 thresholds for normal text, large text and interface components. It blends translucent foregrounds over the background and suggests an alternative text colour when the normal text AA threshold is missed.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "UNFCK",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-03",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-27T23:25:40.416Z",
+  "submission_ref": "d447ec00-024c-11f2-983b-2d29d478e967",
+  "title": "UNFCK Color Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://unfck.site/tools/color-contrast-checker"
+}
