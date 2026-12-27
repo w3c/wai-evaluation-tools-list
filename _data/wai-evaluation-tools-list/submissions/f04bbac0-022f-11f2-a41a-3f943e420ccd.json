@@ -1,0 +1,53 @@
+{
+  "a11yloc": "https://suprb.io/accessibility-statement",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Component",
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "support@suprb.io",
+  "features": "Suprb checks public pages or selected components with axe-core in Chromium at desktop and mobile viewport sizes. Reports show affected elements, WCAG references and checks that need manual review. Compare results across releases, group findings by page and export HTML. Available through a dashboard, API and GitHub Actions workflow.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Time-limited trial",
+    "on",
+    "Pay per use with prepaid credit"
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Suprb",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-27",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-27T19:58:52.012Z",
+  "submission_ref": "f04bbac0-022f-11f2-a41a-3f943e420ccd",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Suprb Accessibility Testing API",
+  "type": [
+    "Online tool",
+    "Server-side integration",
+    "Command-line / CI"
+  ],
+  "website": "https://suprb.io/accessibility"
+}
