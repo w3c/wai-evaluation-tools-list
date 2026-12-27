@@ -1,0 +1,40 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component",
+    "Single page/screen"
+  ],
+  "comments": "This tool evaluates still images, including website screenshots. For a reproducible example, select Try a sample and compare the late order marker with the other markers using the deuteranopia view. The triangle and text provide cues in addition to color.",
+  "contact": "madhusudantripathy77@gmail.com",
+  "features": "Compare a chart or interface screenshot with simulations of deuteranopia, protanopia and tritanopia. A separate grayscale preview helps identify information conveyed by color alone. Open a PNG, JPG or WebP image locally, switch between views and export a PNG for review. Simulations are approximate and cannot certify accessibility.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Other"
+  ],
+  "provider": "OpenBrowserTools",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-12-16",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-27T11:24:33.019Z",
+  "submission_ref": "16e714b0-01e8-11f2-8b39-5d681c0669f3",
+  "title": "Color Blindness Simulator for Images",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://openbrowsertools.com/tools/image-color-blindness"
+}
