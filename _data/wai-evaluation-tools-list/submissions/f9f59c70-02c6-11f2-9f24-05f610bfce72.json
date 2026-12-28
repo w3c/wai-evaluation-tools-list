@@ -1,0 +1,57 @@
+{
+  "a11yloc": "https://eaaguard.com/accessibility/",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "hello@eaaguard.com",
+  "features": "Checks the pages of a website in a real browser against WCAG 2.2 A and AA, groups places with the same cause into one problem and explains how to repair it. Repeats the check on a schedule, sends an email about new faults and creates PDF reports in six languages. It does not replace testing by a person.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "nl"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "EAAGuard",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-24",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-28T14:00:02.231Z",
+  "submission_ref": "f9f59c70-02c6-11f2-9f24-05f610bfce72",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "EAAGuard",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://eaaguard.com/"
+}
