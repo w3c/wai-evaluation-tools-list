@@ -1,0 +1,47 @@
+{
+  "a11yloc": "https://accessknight.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "contact@horizontalimpact.com",
+  "features": "Scans one public web page at a time against 33 automated WCAG 2.1 checks and reports each problem with its severity, element and a suggested fix. Also checks whether AI search tools can reach and read the page. A summary needs no account; a free account shows every finding. Reads the page's HTML without running JavaScript.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Horizontal Impact",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-03-15",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-28T19:26:38.085Z",
+  "submission_ref": "99ff7c40-02f4-11f2-a1df-0184eb5aaae5",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "AccessKnight",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://accessknight.com"
+}
