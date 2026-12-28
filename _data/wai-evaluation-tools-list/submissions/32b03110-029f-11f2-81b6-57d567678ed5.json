@@ -1,0 +1,45 @@
+{
+  "a11yloc": "https://www.devabhi.site/accessibility",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "abhishek@devabhi.site",
+  "features": "Free, no sign-up contrast checker. Enter a text and background colour to get the WCAG contrast ratio and pass or fail for AA and AAA, normal and large text, and non-text contrast (1.4.11). If a pair fails, it suggests the closest colour that passes. Runs in the browser; nothing is sent to a server.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Abhishek Prajapati (DevAbhi)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-24",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-28T09:15:17.537Z",
+  "submission_ref": "32b03110-029f-11f2-81b6-57d567678ed5",
+  "technology": [
+    "CSS"
+  ],
+  "title": "Color Contrast Checker (DevAbhi)",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.devabhi.site/color-contrast-checker"
+}
