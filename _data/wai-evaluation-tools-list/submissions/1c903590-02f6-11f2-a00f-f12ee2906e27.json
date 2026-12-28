@@ -1,0 +1,56 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Sample of pages/screens",
+    "Restricted or password protected pages"
+  ],
+  "browsers": [
+    "Chrome",
+    "Edge",
+    "Opera"
+  ],
+  "comments": "",
+  "contact": "contact@navwide.com",
+  "features": "Navwide scans online shops against WCAG 2.2 A and AA, ranks issues by severity, explains each one in plain language and suggests fixes. It rescans on a schedule and sends an email alert when a site update introduces new issues. A browser extension tests pages behind a login, with texts masked before they are sent.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "fr",
+    "de"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Anwar LAZAAR EI",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-25",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-28T19:37:26.633Z",
+  "submission_ref": "1c903590-02f6-11f2-a00f-f12ee2906e27",
+  "title": "Navwide",
+  "type": [
+    "Browser plugin",
+    "Online tool"
+  ],
+  "website": "https://navwide.com"
+}
