@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "edoaglobalservices137@gmail.com",
+  "features": "Bulk static accessibility checks for lists of web pages. Flags missing alt text, unlabeled fields, empty links and buttons, missing page language or title, blocked zoom, heading issues and duplicate ids, with how to fix them. Reads served HTML only: no JavaScript, contrast or keyboard testing.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "on",
+    "Pay per page on Apify"
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "EDOA Global Services",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-28",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-28T00:32:23.351Z",
+  "submission_ref": "26375470-0256-11f2-93ef-f51a2b6e3fb1",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "A11y Quickcheck",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://apify.com/claude-edoa/a11y-quickcheck"
+}
