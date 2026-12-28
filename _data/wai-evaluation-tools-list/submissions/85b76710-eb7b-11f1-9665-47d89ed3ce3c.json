@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "fixlight@fernwaylabs.com",
+  "features": "Fixlight is a free WordPress plugin. It checks pages with axe-core against WCAG 2.2 A/AA. It lists each problem in plain English. It says why it matters and how to fix it. It also fixes some problems in the page's own code. These include alt text, labels, focus and skip links. Each fix has its own on/off switch.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Fernway Labs",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-23",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-11-28T22:31:58.209Z",
+  "submission_ref": "85b76710-eb7b-11f1-9665-47d89ed3ce3c",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Fixlight",
+  "type": [
+    "CMS plugin"
+  ],
+  "website": "https://fixlight.fernwaylabs.com/"
+}
