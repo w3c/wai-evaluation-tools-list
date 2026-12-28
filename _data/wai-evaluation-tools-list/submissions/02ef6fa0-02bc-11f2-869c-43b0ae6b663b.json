@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "We also sell a paid service that fixes PDFs. This submission is only for the free checker, which shows its full results without payment or sign-up.",
+  "contact": "hello@taggedpage.com",
+  "features": "Check PDF titles, language, page tags and duplicate form labels in your browser. Choose a server check to see automated PDF/UA-1 findings from veraPDF. The checks are free. Optional repairs are paid. Review reading order, descriptions and complex tables manually.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "TaggedPage (I, LLC)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-24",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-28T12:41:32.827Z",
+  "submission_ref": "02ef6fa0-02bc-11f2-869c-43b0ae6b663b",
+  "technology": [
+    "PDF"
+  ],
+  "title": "TaggedPage PDF Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://taggedpage.com/pdf-accessibility-checker/?utm_source=wai-pdf"
+}
