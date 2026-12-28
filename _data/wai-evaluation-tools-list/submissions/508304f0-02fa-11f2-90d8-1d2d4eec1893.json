@@ -1,0 +1,60 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "",
+  "contact": "support@getadascanner.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Chrome extension that runs automated accessibility checks with axe-core on the page you have open, highlights affected elements, and exports a local report. Single-page scans are free. An optional one-time upgrade scans up to 25 pages and creates PDF and CSV reports. Automated results need manual follow-up.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "ADA Compliance Scanner",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-25",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-28T20:07:31.775Z",
+  "submission_ref": "508304f0-02fa-11f2-90d8-1d2d4eec1893",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "ADA Compliance Scanner",
+  "type": [
+    "Browser plugin"
+  ],
+  "website": "https://getadascanner.com/"
+}
