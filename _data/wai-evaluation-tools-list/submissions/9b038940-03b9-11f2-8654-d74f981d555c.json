@@ -1,0 +1,45 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "hello@clientops.dev",
+  "features": "Enter foreground and background CSS colors to check the contrast ratio against WCAG AA thresholds for normal and large text. Compare black and white text on the same background. The checker ignores alpha, so blend translucent colors first. It checks individual color pairs and does not scan pages.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "ClientOps",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-29T18:56:50.644Z",
+  "submission_ref": "9b038940-03b9-11f2-8654-d74f981d555c",
+  "technology": [
+    "CSS"
+  ],
+  "title": "ClientOps CSS Color Converter & WCAG Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://clientops.dev/tools/color-converter/"
+}
