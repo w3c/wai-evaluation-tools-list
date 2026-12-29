@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Restricted or password protected pages"
+  ],
+  "comments": "The free plugin checks one page at a time. A paid add-on, Plainly Accessible Pro, adds whole-site checks and reports. The plugin's main purpose is evaluation. It also has some optional fixes for common theme problems, which are all off by default.",
+  "contact": "support@plainlyplugins.com",
+  "features": "Plainly Accessible is a free WordPress plugin that checks published pages and drafts against WCAG 2.2 and 2.1, levels A and AA. It sorts problems by severity and explains each one in plain English: what is wrong, who it affects and how to fix it. A short checklist helps with manual testing. Checks run in your own browser.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Plainly Plugins",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-13",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-29T18:41:19.836Z",
+  "submission_ref": "70355ab0-03b7-11f2-a4c0-6974126a5d8d",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Plainly Accessible",
+  "type": [
+    "CMS plugin"
+  ],
+  "website": "https://wordpress.org/plugins/plainly-accessible/"
+}
