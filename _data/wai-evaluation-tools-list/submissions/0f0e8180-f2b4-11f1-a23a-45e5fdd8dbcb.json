@@ -1,0 +1,44 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "contact@swatchatlas.com",
+  "features": "Free browser-based WCAG 2.2 AA and AAA color contrast checker for foreground and background hex colors. Computes exact WCAG relative luminance ratios with live normal and large text previews, one-click hue-preserving accessible color fix suggestions, and local client-side execution with no account required.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "SwatchAtlas",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-11",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-08T03:04:18.584Z",
+  "submission_ref": "0f0e8180-f2b4-11f1-a23a-45e5fdd8dbcb",
+  "technology": [
+    "CSS"
+  ],
+  "title": "SwatchAtlas Color Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://swatchatlas.com/contrast-checker/"
+}
