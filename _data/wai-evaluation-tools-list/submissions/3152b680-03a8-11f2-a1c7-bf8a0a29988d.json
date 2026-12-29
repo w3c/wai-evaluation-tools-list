@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "RemedyAccess evaluates websites and reports findings; it does not change the website's content or code. Paid plans also provide suggested HTML, CSS, and ARIA changes, which the user reviews and applies. Submitted by John, Founder, RemedyAccess.",
+  "contact": "info@remedyaccess.com",
+  "features": "RemedyAccess is an automated web accessibility evaluation tool for public websites. It scans public pages for WCAG 2.2 issues, creates an accessibility score, and reports findings by severity. Weekly monitoring detects new issues. Paid plans report detailed findings; a free scan provides a summary.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "RemedyAccess",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-20",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-29T16:52:11.880Z",
+  "submission_ref": "3152b680-03a8-11f2-a1c7-bf8a0a29988d",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "RemedyAccess",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://remedyaccess.com"
+}
