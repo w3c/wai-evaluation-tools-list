@@ -1,0 +1,62 @@
+{
+  "a11yloc": "https://eaa.thaviq.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "Evaluations use representative template samples within plan limits, not every page. Automated results do not establish full conformance; manual review and human validation of statement/ACR drafts are required. A free public pilot is available; paid purchase and subscription checkout are currently restricted to a pilot.",
+  "contact": "contact@thaviq.com",
+  "desktop": [
+    "Android",
+    "iOS",
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Automated website accessibility checks for WCAG 2.0 and 2.1 A/AA, scoped for EAA, ADA Title II/III or Section 508. Groups pages by template, reports code-level findings and manual-review items, records remediation history, and creates accessibility statement and VPAT/ACR drafts for human review.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "de",
+    "sv",
+    "fr",
+    "nl"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "THAVIQ SOFTWARE VENTURES PRIVATE LIMITED",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-29T06:01:55.029Z",
+  "submission_ref": "59779140-034d-11f2-b0eb-c388098ad102",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "THAVIQ",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://eaa.thaviq.com/"
+}
