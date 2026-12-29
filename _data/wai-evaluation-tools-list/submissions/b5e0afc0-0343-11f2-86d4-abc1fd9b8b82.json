@@ -1,0 +1,56 @@
+{
+  "a11yloc": "https://www.martechstackapp.com/docs",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "saurabhmshah746@gmail.com",
+  "features": "Stateless, zero-retention accessibility scanner and CI/CD gate for W3C WCAG 2.2 AA, US Section 508, and EU EN 301 549. Audits HTML, ARIA, forms, and external CSS contrast to generate exact source-code remediation patches with zero runtime overlay scripts.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    ""
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "martechstackapp.com",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-28",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-29T04:52:55.100Z",
+  "submission_ref": "b5e0afc0-0343-11f2-86d4-abc1fd9b8b82",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "MartechStackApp",
+  "type": [
+    "Online tool",
+    "Server-side integration",
+    "Command-line / CI"
+  ],
+  "website": "https://martechstackapp.com"
+}
