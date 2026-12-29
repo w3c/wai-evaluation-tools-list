@@ -1,0 +1,45 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages"
+  ],
+  "automated": [
+    "Component"
+  ],
+  "comments": "The evaluation target is a WebVTT caption track for recorded web audio or video. Choose “Try a vanishing line” on the tool page. The second speaker’s reply has no display time. Select the finding to highlight its source, then compare the two speaker previews. No account or media file is needed. This is a focused timing and manual caption review aid. It cannot establish WCAG conformance.",
+  "contact": "hi@dictawave.com",
+  "features": "Checks WebVTT captions for zero or reversed durations, out-of-order start times and timing syntax errors. Reviewers can jump to a source line, compare dialogue with and without speaker names, and save a report. Files stay in the browser. Caption accuracy, sound cues and synchronization with the media still require human review.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en",
+    "de",
+    "zh"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Other"
+  ],
+  "provider": "Dictawave",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-12-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-29T06:23:37.339Z",
+  "submission_ref": "61b474b0-0350-11f2-8c51-39e1739dc486",
+  "title": "Dictawave WebVTT Caption Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://dictawave.com/vtt-checker"
+}
