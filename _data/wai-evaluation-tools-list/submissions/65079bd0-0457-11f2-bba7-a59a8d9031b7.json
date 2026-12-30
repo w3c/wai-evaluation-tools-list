@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "It checks one whole PDF at a time. The same website also offers a paid service that adds tags to a PDF. This submission is only for the free checker.",
+  "contact": "contact@deltaforge.dev",
+  "features": "Upload a PDF and see which PDF/UA-1 rules it breaks, explained in plain words, with the number of places for each problem. The check runs veraPDF in the background, is free and needs no account. It does not test color contrast.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Delta Forge Ltd.",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-28",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-30T13:46:20.557Z",
+  "submission_ref": "65079bd0-0457-11f2-bba7-a59a8d9031b7",
+  "technology": [
+    "PDF"
+  ],
+  "title": "TagThePDF PDF accessibility checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://tagthepdf.com/pdf-accessibility-checker"
+}
