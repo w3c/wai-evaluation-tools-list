@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Contact: Daniel Oeldenberger, ReikaLabs, Wiesenstraße 3, 79777 Ühlingen-Birkendorf, Germany. WCAG 2.1 support is partial: Reika Audit checks selected criteria only.",
+  "contact": "info@reikalabs.com",
+  "features": "Reika Audit checks individual web pages against selected WCAG 2.1 criteria. Its report flags issues such as missing form labels and low text contrast. A checklist guides manual review. The automated scan alone cannot establish conformance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    "de"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "ReikaLabs",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-25",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-30T15:40:19.578Z",
+  "submission_ref": "516765a0-0467-11f2-a6de-d1d19b64e0bb",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Reika Audit",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://audit.reikalabs.com/"
+}
