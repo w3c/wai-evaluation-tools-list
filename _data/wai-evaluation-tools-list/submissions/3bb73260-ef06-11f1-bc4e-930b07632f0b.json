@@ -1,0 +1,44 @@
+{
+  "a11yloc": "https://accessima.com/accessibility-statement/",
+  "actrules": "",
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Covers success criteria 1.4.3 Contrast (Minimum), 1.4.6 Contrast (Enhanced) and 1.4.11 Non-text Contrast. It checks colour pairs the user enters; it does not scan pages.",
+  "contact": "hello@accessima.com",
+  "features": "Free online checker for text and background colour pairs. Enter hex values or use the colour picker to see the contrast ratio and whether the pair passes WCAG 2.2 AA and AAA for normal text, large text and user interface components, with a live preview. No sign-up needed.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Mobile application",
+    "Document"
+  ],
+  "provider": "Accessima",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-06-09",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-03T10:42:27.591Z",
+  "submission_ref": "3bb73260-ef06-11f1-bc4e-930b07632f0b",
+  "title": "Accessima Colour Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://accessima.com/color-contrast-checker/"
+}
