@@ -1,0 +1,51 @@
+{
+  "a11yloc": "https://scan.erseni.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "erik@erseni.com",
+  "features": "Free online check that tests a public web page in a real browser: contrast, keyboard focus, reduced motion, narrow screens and the accessibility statement. Shows every finding with remediation advice. Paid plans add PDF reports and website monitoring.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    "de"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Erseni Ltd",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-07-09",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-30T19:31:08.252Z",
+  "submission_ref": "8fdb59c0-0487-11f2-8016-556a130814b6",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Erseni Scan",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://scan.erseni.com"
+}
