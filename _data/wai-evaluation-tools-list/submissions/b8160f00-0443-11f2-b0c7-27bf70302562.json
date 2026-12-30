@@ -1,0 +1,54 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "Supports PDF/UA (ISO 14289-1), WCAG 2.1 AA, ADA Title II, and EU EAA compliance. Runs 100% client-side offline in the browser (zero file uploads, works in Airplane Mode on macOS, Windows, and Linux).",
+  "contact": "hola@ordentools.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "100% offline bulk PDF/UA & EAA accessibility auditor that runs strictly in your browser with zero file uploads. Triage dozens or hundreds of PDFs on Mac/Windows/Linux, export CSV & Executive PDF roadmaps, and batch-fix metadata safely without breaking digitally signed PDFs.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en",
+    "es"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "OrdenTools",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-25",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-30T11:25:29.968Z",
+  "submission_ref": "b8160f00-0443-11f2-b0c7-27bf70302562",
+  "technology": [
+    "PDF"
+  ],
+  "title": "BatchUA",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://batchua.ordentools.com/"
+}
