@@ -1,0 +1,50 @@
+{
+  "a11yloc": "https://adaradar.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "comments": "Free scan at https://adaradar.com with no account. Methodology: https://adaradar.com/methodology",
+  "contact": "hello@adaradar.com",
+  "features": "ADA Radar runs a preliminary automated accessibility screening of public websites and PDFs for US municipalities, school districts and web agencies. It checks WCAG 2.1 Level AA indicators and provides a score, flagged items with likely fixes, and a printable report. Free scan available; paid plans add monitoring. Does not replace manual testing.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Document"
+  ],
+  "provider": "Dodson Digital (ADA Radar)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-28",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-30T00:03:24.014Z",
+  "submission_ref": "6e5110e0-03e4-11f2-b6a6-3d422fb5105d",
+  "technology": [
+    "HTML / XHTML",
+    "PDF"
+  ],
+  "title": "ADA Radar",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://adaradar.com"
+}
