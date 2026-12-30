@@ -1,0 +1,51 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Sample of pages/screens"
+  ],
+  "comments": "Runs 100% locally in the browser or WordPress admin with zero file uploads. Audits PDF tag structure (/StructTreeRoot), document title/language metadata, and scanned image flags, triages documents into Archive/HTML-Reflow/Specialist-Remediation buckets, and converts single-column active PDFs into semantic WCAG 2.1 AA HTML5.",
+  "contact": "support@crisplo.com",
+  "features": "100% client-side ADA Title II PDF accessibility triage and single-column semantic HTML reflow tool for municipal, university, and public-entity websites. Generates CSV remediation audits and converts simple text PDFs into accessible HTML5 and WordPress Gutenberg blocks without uploading files.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription"
+  ],
+  "product": [
+    "Document",
+    "Website"
+  ],
+  "provider": "Crisplo Studio",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-30T12:21:00.000Z",
+  "submission_ref": "0de313b3-07d6-4bd2-b94d-3c4921b057d4",
+  "technology": [
+    "PDF",
+    "HTML / XHTML"
+  ],
+  "title": "CivicReflow",
+  "type": [
+    "Online tool",
+    "CMS plugin"
+  ],
+  "website": "https://civicreflow.crisplo.com/"
+}
