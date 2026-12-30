@@ -1,0 +1,56 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Sample of pages/screens",
+    "Restricted or password protected pages"
+  ],
+  "browsers": [
+    "Chrome",
+    "Edge"
+  ],
+  "comments": "Runs 100% locally inside authenticated browser sessions using bundled MIT axe-core (zero DOM uploads). Locks all criteria without automated failures as Needs Human Evaluation (exporting as Not Evaluated) until manual testing checklists and remarks are completed. Exports editable Word .docx based on VPAT Version 2.5 Rev WCAG and GSA OpenACR YAML.",
+  "contact": "support@crisplo.com",
+  "features": "Local-first Chrome and Edge browser extension and web workbench for drafting WCAG 2.1 Level A/AA Accessibility Conformance Reports (ACRs) behind SSO/login walls. Aggregates multi-page axe-core findings across all 50 WCAG 2.1 A/AA criteria while enforcing manual-review checklists before marking any criterion Supports.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    "Subscription"
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Crisplo Studio",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-29",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-30T12:20:00.000Z",
+  "submission_ref": "459207d4-15c6-4567-912d-7c16cdb94ade",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "ACRDraft",
+  "type": [
+    "Browser plugin",
+    "Online tool"
+  ],
+  "website": "https://acrdraft.crisplo.com/"
+}
