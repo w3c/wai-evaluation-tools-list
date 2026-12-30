@@ -1,0 +1,39 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "This is a downloadable, single-file desktop tool. Open index.html in a desktop web browser. It runs offline without an upload. The component under test is an image region. It does not evaluate rendered glyphs, websites or conformance. An optional overlay preview and PNG export are available.",
+  "contact": "support@remindscreen.com",
+  "features": "Manually check the contrast of white or black text against a movable region of a photo. This tool reports the range of ratios and counts samples below 3:1 or 4.5:1. Its eight-pixel grid can miss small highlights. It cannot establish WCAG conformance.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en",
+    "zh-hans",
+    "ja"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Other"
+  ],
+  "provider": "RemindScreen Labs",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-30",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-30T19:49:06.433Z",
+  "submission_ref": "1280b710-048a-11f2-80b3-697273cf0ba7",
+  "title": "Wallpaper Contrast Checker",
+  "type": [
+    "Desktop application"
+  ],
+  "website": "https://github.com/pythonlei/wallpaper-legibility"
+}
