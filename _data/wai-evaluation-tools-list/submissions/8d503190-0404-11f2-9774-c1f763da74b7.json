@@ -1,0 +1,40 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "support@kitbop.com",
+  "features": "Enter the text and background colors for a single web component. KitBop compares the pair against WCAG 2.2 AA and AAA text contrast thresholds. Adjust opacity, preview a suggested text color and copy its CSS. The result covers only the supplied colors.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "KitBop",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-24",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-30T03:53:19.913Z",
+  "submission_ref": "8d503190-0404-11f2-9774-c1f763da74b7",
+  "title": "KitBop Color Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://kitbop.com/tools/color-contrast-checker"
+}
