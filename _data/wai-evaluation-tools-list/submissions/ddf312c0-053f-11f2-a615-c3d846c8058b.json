@@ -1,0 +1,47 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "auditready-b7e05ea7@ctomail.io",
+  "features": "Paste a public page URL and AuditReady runs 12 deterministic checks on the server-rendered HTML — alt text, form labels, heading order and more — each finding names its WCAG 2.2 criterion and a copy-paste fix. Free instant scan; the client-ready report is a one-off $29 per site. No JavaScript is executed; one page per scan; limits stated",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "AuditReady",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-09-26",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-31T17:30:26.669Z",
+  "submission_ref": "ddf312c0-053f-11f2-a615-c3d846c8058b",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "AuditReady",
+  "type": [
+    "Online tool"
+  ],
+  "website": " https://www.auditready.dev/"
+}
