@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "Pik is a general colour picker with a built-in contrast checker and colour-blindness previews; those two parts are what this entry is about. It is in beta. macOS 15 or later (Apple silicon or Intel), and 64-bit Windows 10 (2004 or later) or Windows 11.",
+  "contact": "york@actnow.dev",
+  "desktop": [
+    "Windows",
+    "MacOS"
+  ],
+  "features": "Pick two colours anywhere on screen and see their WCAG contrast ratio and level (Fail, AA Large, AA, AAA). Adjust hue, saturation and brightness, or let Fix raise a failing pair to 3:1. Preview colours as seen with protanopia, deuteranopia, tritanopia and achromatopsia. Checks one colour pair at a time; it does not scan pages.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Time-limited trial",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Document"
+  ],
+  "provider": "ActionNow, LLC",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing",
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-12-31",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-31T21:24:37.089Z",
+  "submission_ref": "94a70600-0560-11f2-9952-d5c07dce6b5a",
+  "title": "Pik",
+  "type": [
+    "Desktop application"
+  ],
+  "website": "https://actnow.dev/pik"
+}
