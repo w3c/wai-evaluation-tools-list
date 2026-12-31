@@ -1,0 +1,44 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "tunoa@cookiesandcache.com.au",
+  "features": "Checks one public web page for text with low colour contrast, images without descriptions, links and buttons without names, form fields without labels, and headings out of order. Uses axe-core and Google PageSpeed Insights, then explains each problem in plain words for small business owners. No sign-up.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Cookies & Cache - Ipswich SEO and Web Design",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-10-11",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-31T20:07:39.466Z",
+  "submission_ref": "d455d2a0-0555-11f2-8a20-5df685358b95",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Cookies & Cache Accessibility Check",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.cookiesandcache.com.au/tools/accessibility-check"
+}
