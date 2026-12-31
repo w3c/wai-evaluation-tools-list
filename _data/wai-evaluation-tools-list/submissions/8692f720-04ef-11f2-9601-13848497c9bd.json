@@ -1,0 +1,43 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Displaying information within web pages"
+  ],
+  "automated": [
+    "Component"
+  ],
+  "comments": "PixelToolHub Color Contrast Checker calculates the contrast ratio between foreground text and background colors. It helps users manually review color combinations against WCAG 2.2 AA and AAA targets for normal and large text in websites, buttons, forms, and navigation.",
+  "contact": "support@pixeltoolhub.com",
+  "features": "PixelToolHub Color Contrast Checker calculates the contrast ratio between foreground text and background colors. It helps users manually review color combinations against WCAG 2.2 AA and AAA targets for normal and large text in websites, buttons, forms, and navigation.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "PixelToolHub",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-30",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-31T07:55:20.338Z",
+  "submission_ref": "8692f720-04ef-11f2-9601-13848497c9bd",
+  "title": "\tPixelToolHub Color Contrast Checke",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://pixeltoolhub.com/tools/contrast-checker"
+}
