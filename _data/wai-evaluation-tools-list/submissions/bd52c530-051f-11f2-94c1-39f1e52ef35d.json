@@ -1,0 +1,54 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "The tool runs online on the Apify platform and needs a free Apify account. Automated rules come from axe-core (MPL-2.0); the keyboard, focus and 320 px tests are our own. Results are not a certificate of conformance.",
+  "contact": "contact@desivaro.com",
+  "features": "Checks up to 10 pages of a website in Chrome at desktop and phone width. It uses the axe-core engine and adds tests of the keyboard path, visible focus and a 320 px screen. The report shows each affected element, explains the problem, suggests a fix and lists what a person still has to check. Reports: HTML, PDF, CSV and JSON.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "es",
+    "fr",
+    "pl"
+  ],
+  "license": [
+    "One-time purchase",
+    "on",
+    "Pay per audited page, no subscription"
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Desivaro",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-04",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-31T13:40:28.035Z",
+  "submission_ref": "bd52c530-051f-11f2-94c1-39f1e52ef35d",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Desivaro Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://desivaro.com/accessibility-checker.html"
+}
