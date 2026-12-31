@@ -1,0 +1,46 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Submitted by Jason Biondo, Founder of Mirin. The checker is free to use without an account. A sample report is available on the tool page.",
+  "contact": "hello@mirin.com",
+  "features": "Checks one public homepage at a phone-sized viewport with axe-core. The report groups issues such as missing image descriptions, unnamed controls and low text contrast, identifies related WCAG criteria, and marks issues visible on the first screen. It covers automated WCAG 2.2 A and AA checks only. Manual review is still needed.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Mirin",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-16",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-31T05:09:36.362Z",
+  "submission_ref": "5f80a4a0-04d8-11f2-abfd-0197d93dbda7",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Mirin Website Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://mirin.com/tools/website-accessibility-checker"
+}
