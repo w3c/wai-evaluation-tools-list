@@ -1,0 +1,61 @@
+{
+  "a11yloc": "https://www.trustscans.com/accessibility",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product",
+    "Restricted or password protected pages"
+  ],
+  "browsers": [
+    "Chrome"
+  ],
+  "comments": "This entry covers the TrustScans web app and the free TrustScans Chrome extension. The web app scans public pages. Pages behind a login are checked with the extension. TrustScans also checks PDFs and offers manual audits.",
+  "contact": "support@trustscans.com",
+  "features": "TrustScans scans whole websites against WCAG 2.0, 2.1 and 2.2. It opens each page in a real browser, scores the results and explains each finding: the page, the element, the criterion and how to fix it. Items that need a human check are listed separately. A free Chrome extension checks the page you have open, including pages behind a login.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Document"
+  ],
+  "provider": "Prolific Digital",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-09-14",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2026-12-31T03:44:43.419Z",
+  "submission_ref": "83df36b0-04cc-11f2-b9f6-bf4fcd846e25",
+  "technology": [
+    "HTML / XHTML",
+    "PDF"
+  ],
+  "title": "TrustScans",
+  "type": [
+    "Browser plugin",
+    "Online tool"
+  ],
+  "website": "https://www.trustscans.com/"
+}
