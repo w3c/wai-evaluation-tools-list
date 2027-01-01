@@ -1,0 +1,64 @@
+{
+  "a11yloc": "https://wcagdoc.com/trust/compliance",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "browsers": [
+    "Chrome",
+    "Safari",
+    "Edge",
+    "Firefox"
+  ],
+  "comments": "",
+  "contact": "support@wcagdoc.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Browser-based PDF accessibility evaluation tool combining embedded veraPDF ISO 14289-1 (PDF/UA-1) validation, 240-DPI rendered WCAG 1.4.3 color-contrast auditing, and forensic MCID text-coverage reporting on macOS, Linux, and Windows. Runs in volatile RAM with zero disk storage; REST API and MCP available.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "PREPFLORA LTD (WCAGDoc Studio)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-26",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-01T05:36:02.636Z",
+  "submission_ref": "3b6898c0-05a5-11f2-b720-b1c2ef093743",
+  "technology": [
+    "PDF"
+  ],
+  "title": "WCAGDoc Studio Free 4-Gate PDF X-Ray",
+  "type": [
+    "Online tool",
+    "Server-side integration",
+    "Command-line / CI"
+  ],
+  "website": "https://wcagdoc.com/tools/pac-2026-fake-green-checker"
+}
