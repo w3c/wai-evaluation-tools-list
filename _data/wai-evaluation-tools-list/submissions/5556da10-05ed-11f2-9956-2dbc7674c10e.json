@@ -1,0 +1,44 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Component"
+  ],
+  "comments": "",
+  "contact": "contact@waweh.com",
+  "features": "Checks the contrast ratio between a text colour and a background colour. Enter two hex codes to see the ratio and pass or fail results for WCAG AA and AAA, for body text, large text, icons and form fields, with a live preview. Free, no account, in English and French.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2"
+  ],
+  "language": [
+    "fr",
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Waweh Global Group International",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2027-01-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-01T14:12:09.905Z",
+  "submission_ref": "5556da10-05ed-11f2-9956-2dbc7674c10e",
+  "technology": [
+    "CSS"
+  ],
+  "title": "Métikit Contrast Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://metikit.com/en/design/contrast-checker/"
+}
