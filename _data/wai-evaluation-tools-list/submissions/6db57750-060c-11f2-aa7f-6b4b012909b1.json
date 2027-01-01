@@ -1,0 +1,46 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "support@siterecord.io",
+  "features": "SiteRecord scans web pages for accessibility issues and lets teams record manual findings. Teams can schedule scans, assign fixes, attach evidence, verify changes and report on progress. A free single-page scan requires no account.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Pacolet Studios LLC",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-02-10",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-01T17:54:45.189Z",
+  "submission_ref": "6db57750-060c-11f2-aa7f-6b4b012909b1",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "SiteRecord",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://siterecord.io/"
+}
