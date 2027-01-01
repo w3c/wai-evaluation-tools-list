@@ -1,0 +1,60 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Displaying information within web pages"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product",
+    "Restricted or password protected pages"
+  ],
+  "comments": "GitHub (MIT Free): https://github.com/Thinrule/thinrule | npm: https://www.npmjs.com/package/thinrule | Live demo: https://app.thinrule.com/demo",
+  "contact": "submit@dir.thinrule.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Thinrule Checks runs WCAG 2.1/2.2 AA/AAA contrast, accessible names, focus order, geometry, typography, and axe-core checks locally beside your dev server (127.0.0.1) on HTML/CSS/ARIA web pages via CLI/proxy (npx thinrule), with a 2D UI review board and local MCP integration. MIT open-source free edition.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    "One-time purchase",
+    "on",
+    "MIT Free / Commercial Pro"
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Thinrule",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-30",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-01T20:06:47.071Z",
+  "submission_ref": "df84baf0-061e-11f2-b78e-cdba52839ba3",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Thinrule",
+  "type": [
+    "Command-line / CI"
+  ],
+  "website": "https://thinrule.com"
+}
