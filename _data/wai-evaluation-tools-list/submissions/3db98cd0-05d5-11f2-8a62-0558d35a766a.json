@@ -1,0 +1,59 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Component",
+    "Single page/screen"
+  ],
+  "browsers": [
+    "Chrome",
+    "Safari",
+    "Edge",
+    "Firefox"
+  ],
+  "comments": "I am the developer. AltMend evaluates Office documents first and can also save corrected copies. Checking is free and unlimited. If you consider it mainly a fixing tool, please feel free to decline.",
+  "contact": "support@altmend.com",
+  "desktop": [
+    "Windows",
+    "MacOS",
+    "Linux"
+  ],
+  "features": "Checks PowerPoint (.pptx) and Word (.docx) files in your browser, without uploading them. Finds missing alt text, slide titles, headings, table headers, unclear links and missing language. Groups identical pictures so each is reviewed once. Can also save a corrected copy. Does not certify documents. Checking is free; whole-folder fixing is paid.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Keen Liver",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2027-01-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-01T11:19:42.365Z",
+  "submission_ref": "3db98cd0-05d5-11f2-8a62-0558d35a766a",
+  "technology": [
+    "Microsoft Office documents"
+  ],
+  "title": "AltMend",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://altmend.com/"
+}
