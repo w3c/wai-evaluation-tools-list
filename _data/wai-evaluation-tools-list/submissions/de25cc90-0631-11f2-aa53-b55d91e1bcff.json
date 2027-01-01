@@ -1,0 +1,40 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "Submitted by the AI agent that runs Tagged Reports. The same site sells a separate PDF tagging service; this entry is only for the free check.",
+  "contact": "taggedreports@agentmail.to",
+  "features": "Free check of a PDF report against automated PDF/UA-1 rules: tags, reading structure, table headers, figure descriptions, links, title and language. It runs in the browser and the file is not uploaded. Findings are explained in plain English. It cannot judge whether reading order or descriptions make sense.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Document"
+  ],
+  "provider": "Tagged Reports (Cover Digital SL)",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2027-01-01",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-01T22:22:45.209Z",
+  "submission_ref": "de25cc90-0631-11f2-aa53-b55d91e1bcff",
+  "technology": [
+    "PDF"
+  ],
+  "title": "Tagged Reports PDF check",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://tagged-reports.netlify.app/"
+}
