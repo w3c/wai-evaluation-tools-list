@@ -1,0 +1,47 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "comments": "The free and paid reports include selected automated accessibility observations alongside technical website checks. The crawler inspects up to 1,000 discoverable public HTML pages, subject to access and time limits. It does not certify WCAG conformance.",
+  "contact": "info@zinas.online",
+  "features": "An automated HTML website inspection tool for publicly accessible pages. Flags selected accessibility issues including missing text alternatives, form labels, heading structure and zoom restrictions, alongside link and technical SEO checks. Free summary; optional paid report. Not a WCAG conformance test.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en",
+    "lv"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "SIA L.E.A.",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-31",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-02T12:45:54.176Z",
+  "submission_ref": "72c70800-06aa-11f2-b9b1-7b5f4de43672",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Zero In on Navigation, Accessibility & Search",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://zinas.online/"
+}
