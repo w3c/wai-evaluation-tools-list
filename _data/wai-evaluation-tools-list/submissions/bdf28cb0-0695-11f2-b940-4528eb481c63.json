@@ -1,0 +1,50 @@
+{
+  "a11yloc": "https://prosvasimo.eu/en/prosvasimotita",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "The interface, the advice and the reports are available in Greek and English.",
+  "contact": "akariavoulas@gmail.com",
+  "features": "Free online check in Greek and English. Enter the address of a page and get the accessibility problems found, who each one affects and how to fix it, with an indicative score, a PDF report and a text file for your developer. No account needed, up to 5 checks a day. An automatic check finds only part of the problems.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "el",
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Andreas Kariavoulas",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-10",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-02T10:17:40.859Z",
+  "submission_ref": "bdf28cb0-0695-11f2-b940-4528eb481c63",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Prosvasimo",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://prosvasimo.eu/en"
+}
