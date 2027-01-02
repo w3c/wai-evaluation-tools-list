@@ -1,0 +1,49 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "",
+  "contact": "hello@kravixweb.com",
+  "features": "Checks one public web page against the automated WCAG 2.2 A and AA rules in axe-core, in a real browser. Shows failing rules grouped by impact, and can email a full report with example elements and links to fixes. Free, no account. Automated rules find only part of the problems, so manual testing is still needed.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Kravixweb",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2026-11-03",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-02T03:01:15.014Z",
+  "submission_ref": "c5f7b260-0658-11f2-bcd0-57ae24dc2e14",
+  "technology": [
+    "HTML / XHTML",
+    "CSS"
+  ],
+  "title": "Kravixweb Free Website Accessibility Checker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://kravixweb.com/tools/accessibility-check"
+}
