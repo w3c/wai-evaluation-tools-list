@@ -1,0 +1,56 @@
+{
+  "a11yloc": "https://validacr.com/accessible-acr-table-exporter",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Entire website / software / product"
+  ],
+  "comments": "ValidACR is an evidence-driven GSA OpenACR 0.1.0 and Revised Section 508 Accessibility Conformance Report (2.5Rev structure) compiler for software vendors, federal contractors, and Higher-Ed teams. It ingests automated Playwright/CLI axe-core JSON and veraPDF 1.30.4 PDF/UA-1 JSON evidence across 77 criteria (55 WCAG 2.0/2.1/2.2 Level A & AA criteria plus Revised Section 508 Chapter 3 Functional Performance Criteria, Chapter 5 Software, and Chapter 6 Support Documentation & E205.4), separates [Machine-Verified Evidence] from [Vendor Manual Attestation Required] rows, and enforces deterministic U.S. Access Board WCAG-to-FPC cross-chapter contradiction locks. Free tier provides unlimited 0-login cross-chapter contradiction linting, OpenACR 0.1.0 YAML/JSON validation, and a Chapter 1 accessible <th scope> preview. Full 4-artifact procurement bundles (semantic HTML5 with 100% <th scope=\"col|row\"> and zero bare <th> tags, OpenACR 0.1.0 YAML, OpenACR JSON, and Evidence Boundary Appendix) unlock via one-time P-Card packs (US$99 for 1 compilation, US$199 for 3, US$399 for 10; 0 credits deducted if blocking errors remain; 60-minute automatic R2 file purge). Disclaimer: VPAT® is a registered trademark of ITI (Information Technology Industry Council); ValidACR is an independent OpenACR-compatible compiler and is not affiliated with, sponsored by, or endorsed by ITI. Automated evidence compilation is a technical engineering aid, not a third-party legal compliance certification or legal advice.",
+  "contact": "support@validacr.com",
+  "features": "Evidence-driven GSA OpenACR 0.1.0 & Revised Section 508 conformance report compiler. Ingests axe-core & veraPDF JSON across 77 WCAG 2.0-2.2 & Section 508 criteria, separates machine evidence from manual attestation, blocks Chapter 3 FPC contradictions, and exports 100% <th scope> HTML5/YAML. Free 0-login linter; US$99-$399 one-time packs.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website",
+    "Document"
+  ],
+  "provider": "ValidACR Team",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing",
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2026-12-31",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-02T07:52:57.791Z",
+  "submission_ref": "866f84f0-0681-11f2-b3a1-1f359e936ff2",
+  "technology": [
+    "HTML / XHTML",
+    "CSS",
+    "PDF"
+  ],
+  "title": "ValidACR",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://validacr.com"
+}
