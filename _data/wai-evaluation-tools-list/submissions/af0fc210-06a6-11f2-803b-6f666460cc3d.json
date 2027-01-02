@@ -1,0 +1,51 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Providing step-by-step evaluation guidance"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens",
+    "Restricted or password protected pages"
+  ],
+  "comments": "",
+  "contact": "talhaaslamx3@gmail.com",
+  "features": "Guides you through testing a website against all 55 WCAG 2.2 Level A and AA criteria, with steps for each one. Imports axe and Lighthouse scans, records findings and exports a report. Runs in the browser without an account. A paid version adds ready-written findings and branding.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Limited free functionality",
+    "One-time purchase",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Talha Imran",
+  "publish-permission": "on",
+  "purpose": [
+    "Manual testing"
+  ],
+  "readterms": "on",
+  "release": "2027-01-02",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-02T12:18:57.329Z",
+  "submission_ref": "af0fc210-06a6-11f2-803b-6f666460cc3d",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Auditmarker",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://auditmarker.netlify.app"
+}
