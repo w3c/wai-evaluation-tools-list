@@ -1,0 +1,37 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "automated": [
+    "Entire website / software / product"
+  ],
+  "comments": "",
+  "contact": "iris.wei@gingiris.com",
+  "features": "Enter your site and up to 3 competitors. Get a free verdict card in about 60 seconds, then the full growth plan for $15: sourced evidence, a website change list, keywords mapped to pages, a $1,000 cold-start budget and a 30-day schedule with owners, metrics and stop rules. Hand it to Claude Code, Cursor or Codex via MCP or a prompt pack.",
+  "form_name": "submission",
+  "form_version": "1",
+  "language": [
+    "en"
+  ],
+  "license": [
+    "Subscription",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Gingiris",
+  "publish-permission": "on",
+  "purpose": [
+    "Simulated user experience"
+  ],
+  "readterms": "on",
+  "release": "2026-12-13",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-02T04:02:33.713Z",
+  "submission_ref": "56a49e10-0661-11f2-8cfb-6f648f2e9b99",
+  "title": "AnyRival",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://www.anyrival.com/"
+}
