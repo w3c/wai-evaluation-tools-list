@@ -1,0 +1,49 @@
+{
+  "a11yloc": "https://soglia.foundable.app/accessibilita",
+  "actrules": "",
+  "assists": [
+    "Generating reports of evaluation results",
+    "Creating an accessibility score"
+  ],
+  "automated": [
+    "Single page/screen",
+    "Sample of pages/screens"
+  ],
+  "comments": "",
+  "contact": "soglia@foundable.app",
+  "features": "Soglia checks the HTML and embedded styles of public web pages without running JavaScript. It separates detected issues from items that need manual review and suggests fixes in Italian. Check one page without an account. With an account, agencies can track changes and create reports for clients.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.2",
+    "WCAG 2.1"
+  ],
+  "language": [
+    "it"
+  ],
+  "license": [
+    "Limited free functionality",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Soglia",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2027-01-02",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-02T13:34:23.042Z",
+  "submission_ref": "3898c220-06b1-11f2-aafd-0f894d273767",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Soglia",
+  "type": [
+    "Online tool"
+  ],
+  "website": "https://soglia.foundable.app/esame"
+}
