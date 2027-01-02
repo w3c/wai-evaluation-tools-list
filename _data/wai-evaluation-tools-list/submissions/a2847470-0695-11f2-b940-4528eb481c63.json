@@ -1,0 +1,48 @@
+{
+  "a11yloc": "",
+  "actrules": "",
+  "assists": [
+    "Displaying information within web pages"
+  ],
+  "automated": [
+    "Single page/screen"
+  ],
+  "comments": "Open source (GPL-2.0-or-later). The check runs with the axe-core engine, which is included in the plugin.",
+  "contact": "akariavoulas@gmail.com",
+  "features": "Free WordPress plugin. Press one button on any page of your site and see the accessibility problems found there, the most serious first. Each one comes with plain-language advice on how to fix it and can be outlined on the page. Runs in your browser, no account, no limit. English and Greek. An automatic check finds only part of the problems.",
+  "form_name": "submission",
+  "form_version": "1",
+  "guideline": [
+    "WCAG 2.1",
+    "WCAG 2.0"
+  ],
+  "language": [
+    "en",
+    "el"
+  ],
+  "license": [
+    "Free",
+    ""
+  ],
+  "product": [
+    "Website"
+  ],
+  "provider": "Andreas Kariavoulas",
+  "publish-permission": "on",
+  "purpose": [
+    "Automated testing"
+  ],
+  "readterms": "on",
+  "release": "2027-01-02",
+  "repository": "wai-evaluation-tools-list",
+  "submission_date": "2027-01-02T10:16:54.839Z",
+  "submission_ref": "a2847470-0695-11f2-b940-4528eb481c63",
+  "technology": [
+    "HTML / XHTML"
+  ],
+  "title": "Prosvasimo – Accessibility Check",
+  "type": [
+    "CMS plugin"
+  ],
+  "website": "https://wordpress.org/plugins/prosvasimo-accessibility-check/"
+}
